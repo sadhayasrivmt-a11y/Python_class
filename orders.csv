@@ -1,0 +1,1001 @@
+order_id,order_date,customer_id,customer_name,city,state,product,category,quantity,unit_price,discount_pct,amount,payment_method,order_status
+1001,2026-05-30,CUST0092,Rahul Iyer,Coimbatore,Tamil Nadu,Headphones,Electronics,1,2499,10,2249.1,COD,Shipped
+1002,2026-11-13,CUST0031,Divya Kumar,Kochi,Kerala,Water Bottle,Home,5,399,5,1895.25,UPI,Cancelled
+1003,2026-07-10,CUST0094,Priya Nair,Kochi,Kerala,T-Shirt,Clothing,1,499,0,499.0,Net Banking,Shipped
+1004,2026-11-19,CUST0068,Divya Das,Mumbai,Maharashtra,Wireless Mouse,Electronics,4,540,5,2052.0,COD,Delivered
+1005,2026-04-09,CUST0235,Priya Iyer,Kochi,Kerala,Wireless Mouse,Electronics,4,540,10,1944.0,COD,Returned
+1006,2026-01-01,CUST0155,Anitha Iyer,Mumbai,Maharashtra,Desk Lamp,Home,2,899,0,1798.0,UPI,Delivered
+1007,2026-07-26,CUST0041,Lakshmi Kumar,Delhi,Delhi,Pen Set,Stationery,4,150,5,570.0,UPI,Delivered
+1008,2026-05-16,CUST0074,Arun Kumar,Chennai,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,Credit Card,Delivered
+1009,2026-02-17,CUST0104,Vijay Reddy,Bengaluru,Karnataka,Backpack,Accessories,2,1350,0,2700.0,COD,Delivered
+1010,2026-05-27,CUST0201,Rahul Kumar,Pune,Maharashtra,Backpack,Accessories,4,1350,0,5400.0,COD,Shipped
+1011,2026-11-15,CUST0115,Anitha Reddy,Bengaluru,Karnataka,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1012,2026-05-28,CUST0145,Meena Nair,Kochi,Kerala,Backpack,Accessories,3,1350,10,3645.0,COD,Delivered
+1013,2026-04-01,CUST0001,Anitha Raj,Pune,Maharashtra,Headphones,Electronics,5,2499,0,12495.0,UPI,Delivered
+1014,2026-10-06,CUST0182,Vijay Nair,Hyderabad,Telangana,Backpack,Accessories,1,1350,0,1350.0,UPI,Returned
+1015,2026-05-22,CUST0181,Karthik Sharma,Mumbai,Maharashtra,Water Bottle,Home,2,399,15,678.3,COD,Delivered
+1016,2026-07-24,CUST0031,Divya Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,10,2427.3,Credit Card,Delivered
+1017,2026-03-15,CUST0167,Vijay Raj,Bengaluru,Karnataka,Keyboard,Electronics,2,1200,0,2400.0,Credit Card,Delivered
+1018,2026-02-20,CUST0187,Imran Iyer,Chennai,Tamil Nadu,Water Bottle,Home,4,399,5,1516.2,Net Banking,Delivered
+1019,2026-04-04,CUST0160,Anitha Kumar,Kochi,Kerala,Headphones,Electronics,1,2499,15,2124.15,COD,Cancelled
+1020,2026-01-13,CUST0147,Priya Raj,Bengaluru,Karnataka,Notebook,Stationery,4,60,5,228.0,Net Banking,Delivered
+1021,2026-01-20,CUST0128,Rahul Iyer,Bengaluru,Karnataka,Running Shoes,Footwear,4,2999,15,10196.6,Credit Card,Delivered
+1022,2026-10-21,CUST0223,Vijay Das,Bengaluru,Karnataka,Desk Lamp,Home,3,899,5,2562.15,Debit Card,Delivered
+1023,2026-02-08,CUST0142,Anitha Khan,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,COD,Delivered
+1024,2026-04-20,CUST0216,Anitha Das,Delhi,Delhi,Headphones,Electronics,2,2499,5,4748.1,COD,Delivered
+1025,2026-06-24,CUST0225,Sneha Nair,Coimbatore,Tamil Nadu,Headphones,Electronics,3,2499,0,7497.0,UPI,Delivered
+1026,2026-06-05,CUST0030,Suresh Reddy,Coimbatore,Tamil Nadu,Backpack,Accessories,4,1350,10,4860.0,COD,Returned
+1027,2026-09-08,CUST0067,Lakshmi Kumar,Mumbai,Maharashtra,Desk Lamp,Home,5,899,5,4270.25,Debit Card,Delivered
+1028,2026-04-21,CUST0043,Lakshmi Khan,Pune,Maharashtra,T-Shirt,Clothing,2,499,15,848.3,Credit Card,Shipped
+1029,2026-06-15,CUST0001,Anitha Raj,Coimbatore,Tamil Nadu,Backpack,Accessories,5,1350,0,6750.0,Debit Card,Delivered
+1030,2026-10-27,CUST0177,Imran Sharma,Delhi,Delhi,Headphones,Electronics,5,2499,0,12495.0,UPI,Cancelled
+1031,2026-03-10,CUST0181,Karthik Sharma,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,Debit Card,Delivered
+1032,2026-11-01,CUST0233,Suresh Reddy,Mumbai,Maharashtra,Running Shoes,Footwear,4,2999,10,10796.4,Net Banking,Delivered
+1033,2026-09-27,CUST0125,Imran Iyer,Bengaluru,Karnataka,Pen Set,Stationery,1,150,0,150.0,COD,Delivered
+1034,2026-09-21,CUST0181,Karthik Sharma,Hyderabad,Telangana,Keyboard,Electronics,5,1200,0,6000.0,Net Banking,Delivered
+1035,2026-08-27,CUST0153,Vijay Kumar,Bengaluru,Karnataka,Backpack,Accessories,5,1350,0,6750.0,Net Banking,Delivered
+1036,2026-09-23,CUST0126,Suresh Kumar,Mumbai,Maharashtra,Notebook,Stationery,1,60,0,60.0,COD,Delivered
+1037,2026-07-11,CUST0245,Lakshmi Nair,Delhi,Delhi,Pen Set,Stationery,4,150,15,510.0,UPI,Delivered
+1038,2026-01-16,CUST0096,Divya Nair,Bengaluru,Karnataka,Pen Set,Stationery,4,150,0,600.0,COD,Cancelled
+1039,2026-08-05,CUST0214,Vijay Sharma,Hyderabad,Telangana,Water Bottle,Home,5,399,15,1695.75,Credit Card,Delivered
+1040,2026-08-19,CUST0244,Arun Kumar,Mumbai,Maharashtra,Water Bottle,Home,1,399,5,379.05,COD,Delivered
+1041,2026-10-19,CUST0028,Anitha Iyer,Chennai,Tamil Nadu,Notebook,Stationery,5,60,0,300.0,UPI,Delivered
+1042,2026-10-04,CUST0236,Suresh Iyer,Hyderabad,Telangana,Headphones,Electronics,3,2499,15,6372.45,Net Banking,Delivered
+1043,2026-03-09,CUST0106,Imran Iyer,Chennai,Tamil Nadu,Backpack,Accessories,5,1350,10,6075.0,Net Banking,Delivered
+1044,2026-10-24,CUST0109,Sneha Das,Pune,Maharashtra,Desk Lamp,Home,1,899,0,899.0,COD,Cancelled
+1045,2026-04-11,CUST0170,Anitha Reddy,Chennai,Tamil Nadu,Wireless Mouse,Electronics,1,540,10,486.0,Credit Card,Delivered
+1046,2026-02-10,CUST0050,Sneha Raj,Mumbai,Maharashtra,Wireless Mouse,Electronics,4,540,0,2160.0,UPI,Returned
+1047,2026-11-13,CUST0031,Divya Kumar,Pune,Maharashtra,T-Shirt,Clothing,5,499,0,2495.0,Debit Card,Delivered
+1048,2026-05-10,CUST0063,Sneha Raj,Chennai,Tamil Nadu,Pen Set,Stationery,4,150,10,540.0,Net Banking,Delivered
+1049,2026-05-26,CUST0062,Priya Sharma,Delhi,Delhi,Headphones,Electronics,5,2499,0,12495.0,UPI,Delivered
+1050,2026-05-14,CUST0124,Imran Kumar,Bengaluru,Karnataka,Wireless Mouse,Electronics,3,540,5,1539.0,Net Banking,Shipped
+1051,2026-04-12,CUST0167,Vijay Raj,Madurai,Tamil Nadu,Notebook,Stationery,3,60,0,180.0,Credit Card,Cancelled
+1052,2026-02-21,CUST0078,Meena Iyer,Kochi,Kerala,Desk Lamp,Home,5,899,0,4495.0,Net Banking,Shipped
+1053,2026-08-21,CUST0114,Karthik Sharma,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,15,2120.75,Debit Card,Delivered
+1054,2026-08-26,CUST0208,Arun Kumar,Madurai,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,UPI,Shipped
+1055,2026-09-21,CUST0168,Sneha Iyer,Pune,Maharashtra,Desk Lamp,Home,1,899,0,899.0,Credit Card,Delivered
+1056,2026-07-21,CUST0038,Lakshmi Sharma,Bengaluru,Karnataka,Backpack,Accessories,4,1350,0,5400.0,COD,Delivered
+1057,2026-06-05,CUST0084,Sneha Kumar,Kochi,Kerala,T-Shirt,Clothing,5,499,15,2120.75,UPI,Delivered
+1058,2026-01-01,CUST0102,Priya Raj,Pune,Maharashtra,Backpack,Accessories,4,1350,5,5130.0,UPI,Cancelled
+1059,2026-08-24,CUST0172,Karthik Khan,Coimbatore,Tamil Nadu,Backpack,Accessories,3,1350,15,3442.5,UPI,Delivered
+1060,2026-10-27,CUST0178,Rahul Nair,Delhi,Delhi,Water Bottle,Home,1,399,0,399.0,Net Banking,Delivered
+1061,2026-07-23,CUST0005,Arun Raj,Mumbai,Maharashtra,Water Bottle,Home,3,399,5,1137.15,UPI,Delivered
+1062,2026-03-04,CUST0217,Arun Sharma,Chennai,Tamil Nadu,Notebook,Stationery,4,60,0,240.0,UPI,Cancelled
+1063,2026-03-17,CUST0118,Sneha Iyer,Kochi,Kerala,Notebook,Stationery,5,60,0,300.0,Net Banking,Delivered
+1064,2026-04-14,CUST0231,Arun Raj,Mumbai,Maharashtra,Backpack,Accessories,1,1350,15,1147.5,UPI,Delivered
+1065,2026-09-24,CUST0109,Sneha Das,Coimbatore,Tamil Nadu,Headphones,Electronics,2,2499,0,4998.0,Debit Card,Delivered
+1066,2026-06-10,CUST0055,Meena Sharma,Chennai,Tamil Nadu,Desk Lamp,Home,2,899,0,1798.0,Credit Card,Delivered
+1067,2026-04-28,CUST0211,Karthik Reddy,Delhi,Delhi,Wireless Mouse,Electronics,4,540,0,2160.0,COD,Shipped
+1068,2026-01-08,CUST0205,Karthik Nair,Bengaluru,Karnataka,Backpack,Accessories,2,1350,0,2700.0,Credit Card,Delivered
+1069,2026-10-28,CUST0216,Anitha Das,Madurai,Tamil Nadu,Headphones,Electronics,5,2499,0,12495.0,Credit Card,Shipped
+1070,2026-07-20,CUST0198,Meena Iyer,Coimbatore,Tamil Nadu,Backpack,Accessories,1,1350,5,1282.5,UPI,Shipped
+1071,2026-07-18,CUST0079,Vijay Sharma,Hyderabad,Telangana,Running Shoes,Footwear,4,2999,5,11396.2,Credit Card,Delivered
+1072,2026-11-27,CUST0032,Anitha Sharma,Pune,Maharashtra,Backpack,Accessories,5,1350,15,5737.5,Credit Card,Cancelled
+1073,2026-03-08,CUST0144,Meena Raj,Delhi,Delhi,T-Shirt,Clothing,4,499,0,1996.0,UPI,Delivered
+1074,2026-05-27,CUST0040,Rahul Reddy,Mumbai,Maharashtra,Desk Lamp,Home,1,899,0,899.0,UPI,Delivered
+1075,2026-09-28,CUST0112,Karthik Sharma,Delhi,Delhi,Keyboard,Electronics,3,1200,0,3600.0,UPI,Delivered
+1076,2026-01-11,CUST0019,Lakshmi Sharma,Pune,Maharashtra,Water Bottle,Home,2,399,5,758.1,Credit Card,Shipped
+1077,2026-05-29,CUST0215,Priya Reddy,Pune,Maharashtra,Backpack,Accessories,2,1350,15,2295.0,COD,Shipped
+1078,2026-04-27,CUST0110,Priya Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,UPI,Cancelled
+1079,2026-04-26,CUST0062,Priya Sharma,Mumbai,Maharashtra,Backpack,Accessories,5,1350,5,6412.5,Debit Card,Delivered
+1080,2026-09-27,CUST0187,Imran Iyer,Hyderabad,Telangana,Running Shoes,Footwear,2,2999,0,5998.0,Debit Card,Delivered
+1081,2026-02-03,CUST0184,Sneha Sharma,Hyderabad,Telangana,Headphones,Electronics,1,2499,10,2249.1,Net Banking,Delivered
+1082,2026-05-07,CUST0040,Rahul Reddy,Kochi,Kerala,Desk Lamp,Home,4,899,15,3056.6,Debit Card,Delivered
+1083,2026-03-23,CUST0136,Karthik Reddy,Chennai,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,Credit Card,Cancelled
+1084,2026-05-15,CUST0122,Vijay Iyer,Delhi,Delhi,Wireless Mouse,Electronics,2,540,0,1080.0,Credit Card,Delivered
+1085,2026-03-24,CUST0091,Karthik Nair,Chennai,Tamil Nadu,Headphones,Electronics,4,2499,10,8996.4,COD,Shipped
+1086,2026-01-03,CUST0025,Rahul Nair,Coimbatore,Tamil Nadu,T-Shirt,Clothing,2,499,10,898.2,Net Banking,Delivered
+1087,2026-04-01,CUST0202,Imran Reddy,Hyderabad,Telangana,T-Shirt,Clothing,3,499,15,1272.45,Net Banking,Returned
+1088,2026-07-19,CUST0205,Karthik Nair,Kochi,Kerala,Backpack,Accessories,3,1350,5,3847.5,Net Banking,Shipped
+1089,2026-05-16,CUST0188,Arun Das,Bengaluru,Karnataka,Headphones,Electronics,3,2499,0,7497.0,Debit Card,Shipped
+1090,2026-04-30,CUST0108,Arun Raj,Bengaluru,Karnataka,Pen Set,Stationery,5,150,5,712.5,Credit Card,Delivered
+1091,2026-05-26,CUST0068,Divya Das,Bengaluru,Karnataka,Pen Set,Stationery,3,150,10,405.0,Credit Card,Delivered
+1092,2026-07-27,CUST0171,Karthik Iyer,Delhi,Delhi,T-Shirt,Clothing,3,499,15,1272.45,UPI,Delivered
+1093,2026-09-17,CUST0095,Anitha Nair,Bengaluru,Karnataka,Keyboard,Electronics,5,1200,0,6000.0,Debit Card,Cancelled
+1094,2026-09-06,CUST0231,Arun Raj,Mumbai,Maharashtra,Desk Lamp,Home,4,899,10,3236.4,Credit Card,Cancelled
+1095,2026-03-23,CUST0213,Rahul Sharma,Madurai,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,COD,Delivered
+1096,2026-06-30,CUST0079,Vijay Sharma,Hyderabad,Telangana,Headphones,Electronics,1,2499,0,2499.0,Net Banking,Delivered
+1097,2026-02-10,CUST0012,Arun Sharma,Bengaluru,Karnataka,Wireless Mouse,Electronics,3,540,15,1377.0,COD,Delivered
+1098,2026-07-21,CUST0178,Rahul Nair,Mumbai,Maharashtra,T-Shirt,Clothing,3,499,15,1272.45,UPI,Delivered
+1099,2026-09-27,CUST0014,Karthik Iyer,Pune,Maharashtra,Pen Set,Stationery,5,150,15,637.5,Debit Card,Delivered
+1100,2026-03-04,CUST0180,Lakshmi Raj,Hyderabad,Telangana,Water Bottle,Home,4,399,0,1596.0,COD,Delivered
+1101,2026-10-04,CUST0237,Lakshmi Khan,Chennai,Tamil Nadu,Pen Set,Stationery,5,150,0,750.0,Debit Card,Shipped
+1102,2026-07-21,CUST0244,Arun Kumar,Delhi,Delhi,Desk Lamp,Home,1,899,0,899.0,COD,Delivered
+1103,2026-05-01,CUST0182,Vijay Nair,Kochi,Kerala,Notebook,Stationery,5,60,0,300.0,Credit Card,Cancelled
+1104,2026-02-20,CUST0165,Meena Das,Hyderabad,Telangana,Keyboard,Electronics,4,1200,0,4800.0,COD,Cancelled
+1105,2026-04-16,CUST0059,Meena Nair,Chennai,Tamil Nadu,Wireless Mouse,Electronics,5,540,0,2700.0,UPI,Delivered
+1106,2026-10-05,CUST0243,Lakshmi Kumar,Chennai,Tamil Nadu,Wireless Mouse,Electronics,4,540,0,2160.0,Net Banking,Cancelled
+1107,2026-04-17,CUST0237,Lakshmi Khan,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,15,848.3,UPI,Delivered
+1108,2026-10-10,CUST0042,Suresh Raj,Kochi,Kerala,Water Bottle,Home,4,399,5,1516.2,Net Banking,Shipped
+1109,2026-03-16,CUST0114,Karthik Sharma,Hyderabad,Telangana,Running Shoes,Footwear,3,2999,0,8997.0,Credit Card,Shipped
+1110,2026-04-14,CUST0168,Sneha Iyer,Pune,Maharashtra,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1111,2026-10-18,CUST0067,Lakshmi Kumar,Pune,Maharashtra,Water Bottle,Home,2,399,0,798.0,Net Banking,Delivered
+1112,2026-08-26,CUST0238,Anitha Iyer,Coimbatore,Tamil Nadu,Headphones,Electronics,1,2499,0,2499.0,Debit Card,Delivered
+1113,2026-08-15,CUST0090,Lakshmi Kumar,Coimbatore,Tamil Nadu,Running Shoes,Footwear,2,2999,0,5998.0,UPI,Delivered
+1114,2026-03-07,CUST0110,Priya Reddy,Madurai,Tamil Nadu,T-Shirt,Clothing,3,499,0,1497.0,UPI,Delivered
+1115,2026-08-28,CUST0010,Divya Reddy,Mumbai,Maharashtra,Notebook,Stationery,1,60,10,54.0,UPI,Delivered
+1116,2026-08-09,CUST0123,Meena Reddy,Mumbai,Maharashtra,T-Shirt,Clothing,5,499,0,2495.0,Net Banking,Delivered
+1117,2026-03-19,CUST0159,Divya Raj,Bengaluru,Karnataka,Running Shoes,Footwear,5,2999,0,14995.0,Net Banking,Shipped
+1118,2026-10-31,CUST0185,Anitha Das,Bengaluru,Karnataka,Water Bottle,Home,5,399,0,1995.0,UPI,Shipped
+1119,2026-09-11,CUST0188,Arun Das,Delhi,Delhi,Water Bottle,Home,5,399,5,1895.25,Debit Card,Delivered
+1120,2026-01-31,CUST0197,Rahul Nair,Delhi,Delhi,Running Shoes,Footwear,3,2999,0,8997.0,UPI,Delivered
+1121,2026-02-24,CUST0068,Divya Das,Mumbai,Maharashtra,T-Shirt,Clothing,2,499,15,848.3,Net Banking,Cancelled
+1122,2026-07-11,CUST0061,Lakshmi Khan,Mumbai,Maharashtra,Wireless Mouse,Electronics,2,540,0,1080.0,Debit Card,Shipped
+1123,2026-01-22,CUST0063,Sneha Raj,Chennai,Tamil Nadu,Desk Lamp,Home,3,899,0,2697.0,UPI,Delivered
+1124,2026-11-24,CUST0239,Rahul Das,Kochi,Kerala,Pen Set,Stationery,1,150,10,135.0,Net Banking,Delivered
+1125,2026-02-18,CUST0030,Suresh Reddy,Coimbatore,Tamil Nadu,Running Shoes,Footwear,2,2999,0,5998.0,UPI,Delivered
+1126,2026-07-27,CUST0125,Imran Iyer,Delhi,Delhi,Desk Lamp,Home,3,899,15,2292.45,COD,Cancelled
+1127,2026-01-10,CUST0146,Meena Khan,Pune,Maharashtra,Pen Set,Stationery,2,150,5,285.0,COD,Delivered
+1128,2026-04-10,CUST0120,Lakshmi Kumar,Pune,Maharashtra,T-Shirt,Clothing,5,499,0,2495.0,UPI,Cancelled
+1129,2026-04-23,CUST0062,Priya Sharma,Chennai,Tamil Nadu,Pen Set,Stationery,5,150,5,712.5,Debit Card,Delivered
+1130,2026-09-24,CUST0002,Anitha Iyer,Madurai,Tamil Nadu,Notebook,Stationery,5,60,0,300.0,Debit Card,Delivered
+1131,2026-01-12,CUST0191,Arun Kumar,Bengaluru,Karnataka,Water Bottle,Home,3,399,15,1017.45,Debit Card,Delivered
+1132,2026-02-02,CUST0148,Karthik Iyer,Kochi,Kerala,Headphones,Electronics,2,2499,5,4748.1,COD,Shipped
+1133,2026-09-16,CUST0073,Lakshmi Khan,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,0,1620.0,Debit Card,Delivered
+1134,2026-08-20,CUST0042,Suresh Raj,Hyderabad,Telangana,Headphones,Electronics,1,2499,0,2499.0,Credit Card,Delivered
+1135,2026-03-28,CUST0107,Priya Nair,Bengaluru,Karnataka,Water Bottle,Home,2,399,0,798.0,UPI,Delivered
+1136,2026-01-01,CUST0055,Meena Sharma,Pune,Maharashtra,Backpack,Accessories,5,1350,5,6412.5,Net Banking,Shipped
+1137,2026-01-15,CUST0046,Vijay Nair,Hyderabad,Telangana,Backpack,Accessories,3,1350,0,4050.0,Net Banking,Delivered
+1138,2026-11-14,CUST0104,Vijay Reddy,Hyderabad,Telangana,Headphones,Electronics,3,2499,0,7497.0,UPI,Delivered
+1139,2026-09-28,CUST0173,Imran Nair,Coimbatore,Tamil Nadu,Notebook,Stationery,2,60,5,114.0,Net Banking,Delivered
+1140,2026-10-22,CUST0231,Arun Raj,Pune,Maharashtra,Pen Set,Stationery,4,150,0,600.0,COD,Cancelled
+1141,2026-02-05,CUST0130,Sneha Das,Madurai,Tamil Nadu,Pen Set,Stationery,2,150,0,300.0,Credit Card,Delivered
+1142,2026-03-20,CUST0095,Anitha Nair,Coimbatore,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,COD,Delivered
+1143,2026-08-12,CUST0078,Meena Iyer,Madurai,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,Credit Card,Delivered
+1144,2026-11-09,CUST0034,Vijay Das,Madurai,Tamil Nadu,Running Shoes,Footwear,2,2999,0,5998.0,Debit Card,Delivered
+1145,2026-01-21,CUST0001,Anitha Raj,Chennai,Tamil Nadu,Headphones,Electronics,3,2499,5,7122.15,COD,Delivered
+1146,2026-04-15,CUST0124,Imran Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,1,899,10,809.1,COD,Shipped
+1147,2026-07-02,CUST0125,Imran Iyer,Madurai,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,Debit Card,Delivered
+1148,2026-07-05,CUST0020,Lakshmi Khan,Delhi,Delhi,Notebook,Stationery,3,60,0,180.0,Credit Card,Delivered
+1149,2026-01-07,CUST0074,Arun Kumar,Bengaluru,Karnataka,T-Shirt,Clothing,4,499,10,1796.4,Net Banking,Delivered
+1150,2026-03-04,CUST0109,Sneha Das,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,Net Banking,Delivered
+1151,2026-06-25,CUST0001,Anitha Raj,Bengaluru,Karnataka,Pen Set,Stationery,2,150,15,255.0,UPI,Cancelled
+1152,2026-06-24,CUST0098,Rahul Das,Bengaluru,Karnataka,Desk Lamp,Home,5,899,5,4270.25,Net Banking,Cancelled
+1153,2026-11-03,CUST0097,Suresh Sharma,Coimbatore,Tamil Nadu,Headphones,Electronics,1,2499,10,2249.1,Debit Card,Delivered
+1154,2026-02-05,CUST0108,Arun Raj,Hyderabad,Telangana,Wireless Mouse,Electronics,2,540,15,918.0,COD,Delivered
+1155,2026-03-23,CUST0014,Karthik Iyer,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,0,1620.0,Net Banking,Delivered
+1156,2026-05-24,CUST0142,Anitha Khan,Coimbatore,Tamil Nadu,Headphones,Electronics,3,2499,0,7497.0,Debit Card,Delivered
+1157,2026-09-30,CUST0082,Rahul Iyer,Hyderabad,Telangana,Keyboard,Electronics,4,1200,0,4800.0,Net Banking,Delivered
+1158,2026-04-17,CUST0111,Rahul Das,Coimbatore,Tamil Nadu,Keyboard,Electronics,5,1200,15,5100.0,Net Banking,Delivered
+1159,2026-08-18,CUST0134,Priya Nair,Hyderabad,Telangana,Pen Set,Stationery,2,150,10,270.0,Credit Card,Delivered
+1160,2026-04-26,CUST0200,Divya Reddy,Mumbai,Maharashtra,Running Shoes,Footwear,2,2999,0,5998.0,Credit Card,Shipped
+1161,2026-02-26,CUST0078,Meena Iyer,Delhi,Delhi,Headphones,Electronics,1,2499,10,2249.1,Debit Card,Cancelled
+1162,2026-10-18,CUST0028,Anitha Iyer,Kochi,Kerala,Keyboard,Electronics,5,1200,0,6000.0,Credit Card,Shipped
+1163,2026-02-19,CUST0090,Lakshmi Kumar,Bengaluru,Karnataka,Wireless Mouse,Electronics,4,540,15,1836.0,COD,Delivered
+1164,2026-05-15,CUST0050,Sneha Raj,Chennai,Tamil Nadu,Backpack,Accessories,1,1350,0,1350.0,Net Banking,Delivered
+1165,2026-08-18,CUST0129,Arun Khan,Mumbai,Maharashtra,Pen Set,Stationery,3,150,10,405.0,Credit Card,Delivered
+1166,2026-08-08,CUST0156,Karthik Raj,Pune,Maharashtra,Pen Set,Stationery,1,150,15,127.5,UPI,Delivered
+1167,2026-11-08,CUST0074,Arun Kumar,Coimbatore,Tamil Nadu,Desk Lamp,Home,3,899,0,2697.0,Credit Card,Delivered
+1168,2026-10-20,CUST0140,Vijay Reddy,Kochi,Kerala,Wireless Mouse,Electronics,1,540,0,540.0,Net Banking,Delivered
+1169,2026-10-24,CUST0177,Imran Sharma,Madurai,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,UPI,Delivered
+1170,2026-03-28,CUST0059,Meena Nair,Hyderabad,Telangana,Notebook,Stationery,5,60,0,300.0,Debit Card,Delivered
+1171,2026-10-17,CUST0243,Lakshmi Kumar,Kochi,Kerala,Running Shoes,Footwear,3,2999,0,8997.0,Credit Card,Cancelled
+1172,2026-03-12,CUST0199,Anitha Raj,Kochi,Kerala,Pen Set,Stationery,1,150,0,150.0,Credit Card,Delivered
+1173,2026-02-15,CUST0058,Anitha Das,Coimbatore,Tamil Nadu,Keyboard,Electronics,1,1200,5,1140.0,COD,Delivered
+1174,2026-01-01,CUST0210,Meena Reddy,Chennai,Tamil Nadu,Notebook,Stationery,4,60,10,216.0,Debit Card,Returned
+1175,2026-08-01,CUST0178,Rahul Nair,Kochi,Kerala,Backpack,Accessories,2,1350,0,2700.0,COD,Delivered
+1176,2026-06-10,CUST0135,Imran Raj,Kochi,Kerala,Notebook,Stationery,4,60,0,240.0,Credit Card,Returned
+1177,2026-04-28,CUST0029,Suresh Khan,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,Net Banking,Cancelled
+1178,2026-08-20,CUST0249,Priya Nair,Mumbai,Maharashtra,Headphones,Electronics,4,2499,15,8496.6,Net Banking,Delivered
+1179,2026-05-23,CUST0150,Anitha Nair,Chennai,Tamil Nadu,Running Shoes,Footwear,1,2999,10,2699.1,UPI,Delivered
+1180,2026-11-23,CUST0166,Priya Kumar,Bengaluru,Karnataka,Pen Set,Stationery,4,150,15,510.0,UPI,Cancelled
+1181,2026-03-27,CUST0248,Anitha Kumar,Coimbatore,Tamil Nadu,Pen Set,Stationery,2,150,0,300.0,Debit Card,Shipped
+1182,2026-08-14,CUST0165,Meena Das,Madurai,Tamil Nadu,Backpack,Accessories,5,1350,0,6750.0,COD,Delivered
+1183,2026-05-10,CUST0238,Anitha Iyer,Hyderabad,Telangana,Wireless Mouse,Electronics,1,540,5,513.0,Net Banking,Delivered
+1184,2026-03-05,CUST0104,Vijay Reddy,Madurai,Tamil Nadu,Backpack,Accessories,4,1350,15,4590.0,Credit Card,Cancelled
+1185,2026-10-08,CUST0114,Karthik Sharma,Kochi,Kerala,Headphones,Electronics,2,2499,10,4498.2,Debit Card,Delivered
+1186,2026-08-03,CUST0152,Meena Das,Coimbatore,Tamil Nadu,Running Shoes,Footwear,1,2999,15,2549.15,Net Banking,Delivered
+1187,2026-11-03,CUST0105,Lakshmi Khan,Hyderabad,Telangana,Running Shoes,Footwear,1,2999,5,2849.05,Net Banking,Delivered
+1188,2026-01-27,CUST0210,Meena Reddy,Bengaluru,Karnataka,Keyboard,Electronics,3,1200,0,3600.0,COD,Cancelled
+1189,2026-07-19,CUST0230,Meena Das,Kochi,Kerala,Notebook,Stationery,5,60,0,300.0,Net Banking,Delivered
+1190,2026-02-04,CUST0066,Suresh Sharma,Coimbatore,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,UPI,Delivered
+1191,2026-02-18,CUST0036,Suresh Khan,Bengaluru,Karnataka,Running Shoes,Footwear,3,2999,0,8997.0,Net Banking,Delivered
+1192,2026-07-19,CUST0036,Suresh Khan,Bengaluru,Karnataka,Water Bottle,Home,1,399,10,359.1,COD,Delivered
+1193,2026-04-21,CUST0055,Meena Sharma,Bengaluru,Karnataka,T-Shirt,Clothing,3,499,5,1422.15,Debit Card,Delivered
+1194,2026-01-25,CUST0211,Karthik Reddy,Delhi,Delhi,Backpack,Accessories,4,1350,0,5400.0,COD,Delivered
+1195,2026-07-04,CUST0048,Priya Khan,Coimbatore,Tamil Nadu,Running Shoes,Footwear,5,2999,0,14995.0,UPI,Cancelled
+1196,2026-02-20,CUST0023,Lakshmi Raj,Bengaluru,Karnataka,Headphones,Electronics,4,2499,5,9496.2,Credit Card,Delivered
+1197,2026-06-06,CUST0121,Meena Sharma,Pune,Maharashtra,Wireless Mouse,Electronics,3,540,15,1377.0,Net Banking,Delivered
+1198,2026-02-16,CUST0217,Arun Sharma,Mumbai,Maharashtra,Water Bottle,Home,2,399,10,718.2,Credit Card,Delivered
+1199,2026-08-06,CUST0208,Arun Kumar,Coimbatore,Tamil Nadu,Headphones,Electronics,4,2499,0,9996.0,Credit Card,Delivered
+1200,2026-06-12,CUST0069,Anitha Nair,Madurai,Tamil Nadu,Backpack,Accessories,2,1350,15,2295.0,Debit Card,Delivered
+1201,2026-09-22,CUST0153,Vijay Kumar,Hyderabad,Telangana,Notebook,Stationery,1,60,5,57.0,COD,Delivered
+1202,2026-11-09,CUST0191,Arun Kumar,Kochi,Kerala,Water Bottle,Home,5,399,10,1795.5,Credit Card,Delivered
+1203,2026-09-16,CUST0150,Anitha Nair,Bengaluru,Karnataka,Pen Set,Stationery,1,150,0,150.0,Credit Card,Cancelled
+1204,2026-04-15,CUST0017,Divya Iyer,Mumbai,Maharashtra,T-Shirt,Clothing,5,499,0,2495.0,Debit Card,Delivered
+1205,2026-08-10,CUST0070,Imran Iyer,Madurai,Tamil Nadu,Notebook,Stationery,1,60,0,60.0,Net Banking,Shipped
+1206,2026-09-07,CUST0036,Suresh Khan,Kochi,Kerala,Running Shoes,Footwear,3,2999,10,8097.3,Credit Card,Delivered
+1207,2026-06-16,CUST0103,Priya Kumar,Madurai,Tamil Nadu,Water Bottle,Home,3,399,0,1197.0,UPI,Shipped
+1208,2026-11-18,CUST0159,Divya Raj,Pune,Maharashtra,Headphones,Electronics,4,2499,5,9496.2,Net Banking,Delivered
+1209,2026-06-24,CUST0159,Divya Raj,Bengaluru,Karnataka,Desk Lamp,Home,5,899,10,4045.5,Net Banking,Shipped
+1210,2026-05-05,CUST0243,Lakshmi Kumar,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,UPI,Delivered
+1211,2026-03-28,CUST0128,Rahul Iyer,Bengaluru,Karnataka,Keyboard,Electronics,1,1200,0,1200.0,Credit Card,Delivered
+1212,2026-05-31,CUST0076,Vijay Iyer,Hyderabad,Telangana,Water Bottle,Home,1,399,0,399.0,Net Banking,Cancelled
+1213,2026-07-27,CUST0135,Imran Raj,Hyderabad,Telangana,Backpack,Accessories,3,1350,0,4050.0,Debit Card,Delivered
+1214,2026-01-04,CUST0040,Rahul Reddy,Delhi,Delhi,Pen Set,Stationery,3,150,0,450.0,UPI,Delivered
+1215,2026-06-23,CUST0133,Arun Iyer,Coimbatore,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,Net Banking,Cancelled
+1216,2026-03-08,CUST0080,Divya Reddy,Madurai,Tamil Nadu,Pen Set,Stationery,3,150,0,450.0,COD,Returned
+1217,2026-04-29,CUST0069,Anitha Nair,Pune,Maharashtra,Backpack,Accessories,4,1350,0,5400.0,Credit Card,Returned
+1218,2026-01-11,CUST0247,Priya Reddy,Pune,Maharashtra,Pen Set,Stationery,4,150,0,600.0,UPI,Delivered
+1219,2026-09-11,CUST0076,Vijay Iyer,Hyderabad,Telangana,Desk Lamp,Home,2,899,0,1798.0,Debit Card,Delivered
+1220,2026-02-08,CUST0138,Rahul Iyer,Hyderabad,Telangana,Headphones,Electronics,3,2499,5,7122.15,UPI,Delivered
+1221,2026-06-06,CUST0172,Karthik Khan,Delhi,Delhi,T-Shirt,Clothing,4,499,10,1796.4,Credit Card,Delivered
+1222,2026-03-09,CUST0045,Sneha Iyer,Pune,Maharashtra,Backpack,Accessories,4,1350,10,4860.0,Credit Card,Delivered
+1223,2026-06-20,CUST0099,Sneha Nair,Bengaluru,Karnataka,Running Shoes,Footwear,3,2999,5,8547.15,Debit Card,Returned
+1224,2026-06-21,CUST0127,Meena Das,Delhi,Delhi,Keyboard,Electronics,4,1200,0,4800.0,Credit Card,Cancelled
+1225,2026-11-13,CUST0250,Divya Iyer,Delhi,Delhi,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1226,2026-09-21,CUST0208,Arun Kumar,Coimbatore,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,COD,Cancelled
+1227,2026-07-18,CUST0132,Vijay Kumar,Coimbatore,Tamil Nadu,Keyboard,Electronics,1,1200,0,1200.0,UPI,Delivered
+1228,2026-02-27,CUST0085,Meena Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,1,899,0,899.0,Net Banking,Delivered
+1229,2026-03-07,CUST0056,Anitha Khan,Mumbai,Maharashtra,Desk Lamp,Home,3,899,10,2427.3,Credit Card,Delivered
+1230,2026-11-14,CUST0118,Sneha Iyer,Delhi,Delhi,Water Bottle,Home,3,399,0,1197.0,Net Banking,Shipped
+1231,2026-01-19,CUST0180,Lakshmi Raj,Madurai,Tamil Nadu,Keyboard,Electronics,5,1200,0,6000.0,COD,Delivered
+1232,2026-03-01,CUST0209,Arun Nair,Mumbai,Maharashtra,Keyboard,Electronics,5,1200,10,5400.0,Net Banking,Shipped
+1233,2026-06-20,CUST0112,Karthik Sharma,Bengaluru,Karnataka,Running Shoes,Footwear,1,2999,10,2699.1,COD,Shipped
+1234,2026-09-14,CUST0007,Meena Iyer,Kochi,Kerala,Notebook,Stationery,2,60,10,108.0,UPI,Delivered
+1235,2026-02-27,CUST0008,Vijay Kumar,Madurai,Tamil Nadu,Running Shoes,Footwear,3,2999,0,8997.0,Net Banking,Cancelled
+1236,2026-11-26,CUST0123,Meena Reddy,Delhi,Delhi,Water Bottle,Home,1,399,0,399.0,Credit Card,Delivered
+1237,2026-01-10,CUST0038,Lakshmi Sharma,Mumbai,Maharashtra,Pen Set,Stationery,2,150,10,270.0,UPI,Delivered
+1238,2026-01-23,CUST0107,Priya Nair,Pune,Maharashtra,Backpack,Accessories,1,1350,0,1350.0,Credit Card,Returned
+1239,2026-10-11,CUST0079,Vijay Sharma,Mumbai,Maharashtra,Backpack,Accessories,5,1350,0,6750.0,Credit Card,Cancelled
+1240,2026-08-15,CUST0215,Priya Reddy,Chennai,Tamil Nadu,Wireless Mouse,Electronics,5,540,0,2700.0,UPI,Delivered
+1241,2026-04-17,CUST0157,Suresh Reddy,Chennai,Tamil Nadu,Notebook,Stationery,5,60,5,285.0,Credit Card,Delivered
+1242,2026-03-27,CUST0105,Lakshmi Khan,Kochi,Kerala,Notebook,Stationery,1,60,0,60.0,COD,Cancelled
+1243,2026-08-18,CUST0047,Anitha Sharma,Delhi,Delhi,Water Bottle,Home,1,399,10,359.1,Net Banking,Delivered
+1244,2026-09-04,CUST0073,Lakshmi Khan,Pune,Maharashtra,Water Bottle,Home,2,399,0,798.0,UPI,Shipped
+1245,2026-04-15,CUST0232,Priya Reddy,Coimbatore,Tamil Nadu,Headphones,Electronics,3,2499,15,6372.45,Debit Card,Delivered
+1246,2026-06-17,CUST0049,Anitha Sharma,Bengaluru,Karnataka,Desk Lamp,Home,3,899,0,2697.0,Net Banking,Delivered
+1247,2026-12-01,CUST0003,Karthik Reddy,Mumbai,Maharashtra,Headphones,Electronics,3,2499,15,6372.45,UPI,Shipped
+1248,2026-08-20,CUST0215,Priya Reddy,Chennai,Tamil Nadu,Water Bottle,Home,5,399,0,1995.0,Debit Card,Delivered
+1249,2026-10-18,CUST0070,Imran Iyer,Hyderabad,Telangana,Keyboard,Electronics,5,1200,0,6000.0,Net Banking,Delivered
+1250,2026-06-23,CUST0126,Suresh Kumar,Kochi,Kerala,Headphones,Electronics,2,2499,5,4748.1,UPI,Delivered
+1251,2026-01-23,CUST0130,Sneha Das,Hyderabad,Telangana,Notebook,Stationery,4,60,0,240.0,Credit Card,Delivered
+1252,2026-06-11,CUST0110,Priya Reddy,Madurai,Tamil Nadu,Water Bottle,Home,3,399,5,1137.15,Credit Card,Delivered
+1253,2026-10-19,CUST0158,Anitha Raj,Kochi,Kerala,Notebook,Stationery,5,60,10,270.0,Credit Card,Delivered
+1254,2026-10-31,CUST0103,Priya Kumar,Delhi,Delhi,Desk Lamp,Home,5,899,5,4270.25,COD,Shipped
+1255,2026-07-13,CUST0245,Lakshmi Nair,Mumbai,Maharashtra,Headphones,Electronics,3,2499,0,7497.0,COD,Delivered
+1256,2026-09-07,CUST0226,Imran Iyer,Pune,Maharashtra,Wireless Mouse,Electronics,4,540,10,1944.0,Net Banking,Delivered
+1257,2026-11-02,CUST0027,Vijay Sharma,Delhi,Delhi,Keyboard,Electronics,5,1200,0,6000.0,UPI,Returned
+1258,2026-08-25,CUST0220,Priya Reddy,Pune,Maharashtra,Water Bottle,Home,5,399,15,1695.75,Credit Card,Delivered
+1259,2026-01-03,CUST0218,Vijay Iyer,Chennai,Tamil Nadu,Notebook,Stationery,4,60,5,228.0,Debit Card,Delivered
+1260,2026-06-11,CUST0155,Anitha Iyer,Pune,Maharashtra,T-Shirt,Clothing,4,499,5,1896.2,Credit Card,Delivered
+1261,2026-05-19,CUST0238,Anitha Iyer,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,5,540,0,2700.0,UPI,Delivered
+1262,2026-09-23,CUST0177,Imran Sharma,Mumbai,Maharashtra,Headphones,Electronics,2,2499,10,4498.2,COD,Delivered
+1263,2026-08-11,CUST0050,Sneha Raj,Mumbai,Maharashtra,Backpack,Accessories,5,1350,0,6750.0,COD,Delivered
+1264,2026-02-27,CUST0024,Sneha Sharma,Mumbai,Maharashtra,Desk Lamp,Home,3,899,10,2427.3,Debit Card,Delivered
+1265,2026-11-06,CUST0006,Anitha Reddy,Coimbatore,Tamil Nadu,Desk Lamp,Home,5,899,15,3820.75,Credit Card,Returned
+1266,2026-03-29,CUST0158,Anitha Raj,Delhi,Delhi,Keyboard,Electronics,5,1200,10,5400.0,Net Banking,Delivered
+1267,2026-06-24,CUST0060,Vijay Nair,Bengaluru,Karnataka,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1268,2026-04-02,CUST0233,Suresh Reddy,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,UPI,Delivered
+1269,2026-08-23,CUST0163,Lakshmi Raj,Kochi,Kerala,T-Shirt,Clothing,5,499,0,2495.0,Net Banking,Delivered
+1270,2026-08-10,CUST0032,Anitha Sharma,Hyderabad,Telangana,Notebook,Stationery,5,60,0,300.0,UPI,Delivered
+1271,2026-10-16,CUST0159,Divya Raj,Pune,Maharashtra,Backpack,Accessories,2,1350,5,2565.0,Debit Card,Delivered
+1272,2026-05-28,CUST0212,Imran Khan,Hyderabad,Telangana,Headphones,Electronics,5,2499,0,12495.0,UPI,Shipped
+1273,2026-05-27,CUST0070,Imran Iyer,Hyderabad,Telangana,Keyboard,Electronics,2,1200,15,2040.0,Credit Card,Delivered
+1274,2026-05-16,CUST0192,Suresh Raj,Madurai,Tamil Nadu,Running Shoes,Footwear,4,2999,0,11996.0,COD,Delivered
+1275,2026-11-25,CUST0076,Vijay Iyer,Chennai,Tamil Nadu,Headphones,Electronics,1,2499,0,2499.0,UPI,Shipped
+1276,2026-04-26,CUST0232,Priya Reddy,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,10,1458.0,Net Banking,Delivered
+1277,2026-01-02,CUST0183,Vijay Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,1,499,10,449.1,Debit Card,Shipped
+1278,2026-08-18,CUST0044,Meena Sharma,Chennai,Tamil Nadu,Desk Lamp,Home,5,899,5,4270.25,UPI,Delivered
+1279,2026-06-29,CUST0002,Anitha Iyer,Coimbatore,Tamil Nadu,Pen Set,Stationery,4,150,0,600.0,COD,Delivered
+1280,2026-11-25,CUST0209,Arun Nair,Kochi,Kerala,Notebook,Stationery,1,60,10,54.0,Credit Card,Shipped
+1281,2026-11-17,CUST0198,Meena Iyer,Bengaluru,Karnataka,T-Shirt,Clothing,4,499,10,1796.4,UPI,Cancelled
+1282,2026-04-24,CUST0194,Anitha Raj,Mumbai,Maharashtra,Keyboard,Electronics,2,1200,15,2040.0,Debit Card,Delivered
+1283,2026-01-01,CUST0208,Arun Kumar,Chennai,Tamil Nadu,Running Shoes,Footwear,2,2999,0,5998.0,UPI,Cancelled
+1284,2026-04-27,CUST0146,Meena Khan,Pune,Maharashtra,Running Shoes,Footwear,5,2999,15,12745.75,Net Banking,Delivered
+1285,2026-08-04,CUST0209,Arun Nair,Madurai,Tamil Nadu,Headphones,Electronics,2,2499,5,4748.1,Debit Card,Delivered
+1286,2026-07-20,CUST0103,Priya Kumar,Pune,Maharashtra,Running Shoes,Footwear,5,2999,0,14995.0,UPI,Delivered
+1287,2026-05-15,CUST0129,Arun Khan,Hyderabad,Telangana,Water Bottle,Home,3,399,10,1077.3,UPI,Delivered
+1288,2026-04-12,CUST0173,Imran Nair,Chennai,Tamil Nadu,Wireless Mouse,Electronics,3,540,0,1620.0,Credit Card,Shipped
+1289,2026-04-28,CUST0044,Meena Sharma,Coimbatore,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1290,2026-09-30,CUST0103,Priya Kumar,Pune,Maharashtra,Water Bottle,Home,4,399,5,1516.2,UPI,Delivered
+1291,2026-03-11,CUST0079,Vijay Sharma,Pune,Maharashtra,Backpack,Accessories,5,1350,0,6750.0,UPI,Delivered
+1292,2026-08-04,CUST0098,Rahul Das,Coimbatore,Tamil Nadu,Keyboard,Electronics,4,1200,5,4560.0,Net Banking,Delivered
+1293,2026-06-24,CUST0016,Rahul Iyer,Delhi,Delhi,Notebook,Stationery,4,60,0,240.0,UPI,Delivered
+1294,2026-04-06,CUST0053,Meena Khan,Bengaluru,Karnataka,Notebook,Stationery,3,60,15,153.0,Credit Card,Shipped
+1295,2026-05-16,CUST0208,Arun Kumar,Chennai,Tamil Nadu,Pen Set,Stationery,1,150,0,150.0,UPI,Shipped
+1296,2026-03-29,CUST0123,Meena Reddy,Mumbai,Maharashtra,T-Shirt,Clothing,3,499,10,1347.3,UPI,Delivered
+1297,2026-01-18,CUST0122,Vijay Iyer,Kochi,Kerala,T-Shirt,Clothing,5,499,5,2370.25,UPI,Delivered
+1298,2026-10-12,CUST0242,Arun Iyer,Hyderabad,Telangana,Running Shoes,Footwear,5,2999,0,14995.0,Debit Card,Shipped
+1299,2026-03-26,CUST0248,Anitha Kumar,Coimbatore,Tamil Nadu,Desk Lamp,Home,4,899,0,3596.0,COD,Delivered
+1300,2026-08-16,CUST0074,Arun Kumar,Coimbatore,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,Credit Card,Delivered
+1301,2026-10-20,CUST0200,Divya Reddy,Kochi,Kerala,Notebook,Stationery,4,60,15,204.0,Net Banking,Cancelled
+1302,2026-01-16,CUST0038,Lakshmi Sharma,Madurai,Tamil Nadu,Wireless Mouse,Electronics,5,540,10,2430.0,COD,Delivered
+1303,2026-10-30,CUST0032,Anitha Sharma,Madurai,Tamil Nadu,Running Shoes,Footwear,3,2999,0,8997.0,Net Banking,Delivered
+1304,2026-04-30,CUST0139,Imran Nair,Mumbai,Maharashtra,Backpack,Accessories,3,1350,5,3847.5,Debit Card,Delivered
+1305,2026-05-03,CUST0110,Priya Reddy,Bengaluru,Karnataka,Keyboard,Electronics,1,1200,0,1200.0,UPI,Delivered
+1306,2026-11-15,CUST0162,Karthik Sharma,Pune,Maharashtra,Running Shoes,Footwear,4,2999,15,10196.6,UPI,Delivered
+1307,2026-02-10,CUST0229,Karthik Iyer,Madurai,Tamil Nadu,Pen Set,Stationery,5,150,0,750.0,Debit Card,Delivered
+1308,2026-09-05,CUST0233,Suresh Reddy,Delhi,Delhi,Keyboard,Electronics,1,1200,15,1020.0,Credit Card,Delivered
+1309,2026-10-14,CUST0110,Priya Reddy,Madurai,Tamil Nadu,Pen Set,Stationery,5,150,10,675.0,COD,Delivered
+1310,2026-03-04,CUST0223,Vijay Das,Madurai,Tamil Nadu,Headphones,Electronics,1,2499,0,2499.0,COD,Cancelled
+1311,2026-02-22,CUST0073,Lakshmi Khan,Kochi,Kerala,Backpack,Accessories,4,1350,0,5400.0,COD,Shipped
+1312,2026-07-18,CUST0214,Vijay Sharma,Delhi,Delhi,Keyboard,Electronics,3,1200,15,3060.0,Debit Card,Delivered
+1313,2026-06-04,CUST0136,Karthik Reddy,Delhi,Delhi,Desk Lamp,Home,3,899,10,2427.3,Credit Card,Delivered
+1314,2026-05-14,CUST0044,Meena Sharma,Chennai,Tamil Nadu,Headphones,Electronics,3,2499,15,6372.45,Credit Card,Delivered
+1315,2026-01-18,CUST0028,Anitha Iyer,Mumbai,Maharashtra,T-Shirt,Clothing,4,499,0,1996.0,Credit Card,Delivered
+1316,2026-07-27,CUST0208,Arun Kumar,Bengaluru,Karnataka,Wireless Mouse,Electronics,2,540,0,1080.0,Credit Card,Delivered
+1317,2026-07-05,CUST0056,Anitha Khan,Pune,Maharashtra,Running Shoes,Footwear,4,2999,0,11996.0,UPI,Delivered
+1318,2026-01-20,CUST0030,Suresh Reddy,Bengaluru,Karnataka,Backpack,Accessories,1,1350,5,1282.5,Net Banking,Delivered
+1319,2026-08-01,CUST0078,Meena Iyer,Mumbai,Maharashtra,Notebook,Stationery,3,60,15,153.0,Credit Card,Cancelled
+1320,2026-09-15,CUST0136,Karthik Reddy,Pune,Maharashtra,T-Shirt,Clothing,4,499,10,1796.4,Debit Card,Returned
+1321,2026-08-14,CUST0184,Sneha Sharma,Bengaluru,Karnataka,Notebook,Stationery,3,60,0,180.0,Net Banking,Delivered
+1322,2026-08-30,CUST0184,Sneha Sharma,Hyderabad,Telangana,Headphones,Electronics,2,2499,0,4998.0,COD,Delivered
+1323,2026-09-16,CUST0178,Rahul Nair,Bengaluru,Karnataka,Backpack,Accessories,5,1350,0,6750.0,COD,Delivered
+1324,2026-11-07,CUST0090,Lakshmi Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,1,899,10,809.1,Debit Card,Delivered
+1325,2026-03-03,CUST0095,Anitha Nair,Hyderabad,Telangana,Notebook,Stationery,3,60,0,180.0,Credit Card,Delivered
+1326,2026-08-15,CUST0019,Lakshmi Sharma,Bengaluru,Karnataka,Backpack,Accessories,5,1350,0,6750.0,Net Banking,Delivered
+1327,2026-08-09,CUST0169,Divya Das,Madurai,Tamil Nadu,Water Bottle,Home,5,399,0,1995.0,Net Banking,Delivered
+1328,2026-10-17,CUST0018,Karthik Iyer,Hyderabad,Telangana,Headphones,Electronics,2,2499,10,4498.2,Net Banking,Delivered
+1329,2026-10-10,CUST0011,Rahul Iyer,Kochi,Kerala,Wireless Mouse,Electronics,4,540,0,2160.0,Debit Card,Delivered
+1330,2026-02-13,CUST0054,Suresh Reddy,Delhi,Delhi,Water Bottle,Home,2,399,0,798.0,Debit Card,Delivered
+1331,2026-01-10,CUST0196,Suresh Khan,Delhi,Delhi,Water Bottle,Home,4,399,10,1436.4,Credit Card,Shipped
+1332,2026-03-10,CUST0144,Meena Raj,Kochi,Kerala,T-Shirt,Clothing,1,499,5,474.05,COD,Delivered
+1333,2026-08-13,CUST0136,Karthik Reddy,Bengaluru,Karnataka,Water Bottle,Home,5,399,0,1995.0,Net Banking,Cancelled
+1334,2026-06-12,CUST0058,Anitha Das,Bengaluru,Karnataka,Pen Set,Stationery,3,150,0,450.0,UPI,Shipped
+1335,2026-05-27,CUST0015,Karthik Kumar,Hyderabad,Telangana,Headphones,Electronics,1,2499,0,2499.0,Credit Card,Delivered
+1336,2026-09-18,CUST0193,Arun Kumar,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,5,540,15,2295.0,Credit Card,Delivered
+1337,2026-08-28,CUST0229,Karthik Iyer,Coimbatore,Tamil Nadu,Headphones,Electronics,4,2499,10,8996.4,Net Banking,Delivered
+1338,2026-01-07,CUST0152,Meena Das,Pune,Maharashtra,T-Shirt,Clothing,4,499,0,1996.0,UPI,Delivered
+1339,2026-01-10,CUST0247,Priya Reddy,Chennai,Tamil Nadu,Desk Lamp,Home,1,899,5,854.05,Net Banking,Delivered
+1340,2026-04-09,CUST0248,Anitha Kumar,Kochi,Kerala,Headphones,Electronics,2,2499,0,4998.0,Credit Card,Delivered
+1341,2026-04-15,CUST0074,Arun Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,5,899,15,3820.75,Debit Card,Delivered
+1342,2026-06-27,CUST0058,Anitha Das,Pune,Maharashtra,Wireless Mouse,Electronics,2,540,10,972.0,COD,Delivered
+1343,2026-06-16,CUST0093,Arun Raj,Bengaluru,Karnataka,Water Bottle,Home,3,399,0,1197.0,COD,Delivered
+1344,2026-11-24,CUST0105,Lakshmi Khan,Pune,Maharashtra,Wireless Mouse,Electronics,4,540,0,2160.0,Debit Card,Delivered
+1345,2026-09-06,CUST0141,Karthik Nair,Pune,Maharashtra,Pen Set,Stationery,1,150,0,150.0,Net Banking,Shipped
+1346,2026-08-01,CUST0151,Meena Nair,Bengaluru,Karnataka,Notebook,Stationery,1,60,15,51.0,Credit Card,Delivered
+1347,2026-06-14,CUST0090,Lakshmi Kumar,Mumbai,Maharashtra,Notebook,Stationery,4,60,0,240.0,UPI,Delivered
+1348,2026-06-05,CUST0163,Lakshmi Raj,Delhi,Delhi,Wireless Mouse,Electronics,5,540,15,2295.0,UPI,Delivered
+1349,2026-10-19,CUST0043,Lakshmi Khan,Hyderabad,Telangana,Backpack,Accessories,2,1350,10,2430.0,Credit Card,Delivered
+1350,2026-10-07,CUST0073,Lakshmi Khan,Pune,Maharashtra,Wireless Mouse,Electronics,4,540,0,2160.0,Debit Card,Delivered
+1351,2026-05-10,CUST0095,Anitha Nair,Bengaluru,Karnataka,Desk Lamp,Home,3,899,5,2562.15,Debit Card,Delivered
+1352,2026-07-23,CUST0247,Priya Reddy,Delhi,Delhi,Headphones,Electronics,2,2499,5,4748.1,Net Banking,Returned
+1353,2026-04-04,CUST0103,Priya Kumar,Hyderabad,Telangana,Notebook,Stationery,4,60,0,240.0,COD,Delivered
+1354,2026-05-26,CUST0163,Lakshmi Raj,Kochi,Kerala,Wireless Mouse,Electronics,2,540,0,1080.0,Credit Card,Delivered
+1355,2026-05-20,CUST0114,Karthik Sharma,Bengaluru,Karnataka,Running Shoes,Footwear,4,2999,10,10796.4,UPI,Shipped
+1356,2026-09-22,CUST0100,Vijay Raj,Pune,Maharashtra,Backpack,Accessories,3,1350,5,3847.5,COD,Shipped
+1357,2026-09-27,CUST0191,Arun Kumar,Hyderabad,Telangana,Notebook,Stationery,2,60,10,108.0,Credit Card,Delivered
+1358,2026-03-21,CUST0015,Karthik Kumar,Pune,Maharashtra,Running Shoes,Footwear,3,2999,15,7647.45,UPI,Delivered
+1359,2026-06-24,CUST0064,Divya Raj,Pune,Maharashtra,Keyboard,Electronics,1,1200,0,1200.0,Net Banking,Delivered
+1360,2026-10-17,CUST0222,Rahul Raj,Bengaluru,Karnataka,Desk Lamp,Home,4,899,0,3596.0,COD,Shipped
+1361,2026-07-24,CUST0017,Divya Iyer,Coimbatore,Tamil Nadu,Backpack,Accessories,4,1350,15,4590.0,COD,Delivered
+1362,2026-09-03,CUST0088,Meena Iyer,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,15,2292.45,Credit Card,Delivered
+1363,2026-03-16,CUST0007,Meena Iyer,Chennai,Tamil Nadu,Pen Set,Stationery,3,150,10,405.0,Net Banking,Delivered
+1364,2026-03-03,CUST0211,Karthik Reddy,Mumbai,Maharashtra,Wireless Mouse,Electronics,1,540,0,540.0,UPI,Cancelled
+1365,2026-10-13,CUST0144,Meena Raj,Kochi,Kerala,T-Shirt,Clothing,1,499,5,474.05,Debit Card,Shipped
+1366,2026-06-28,CUST0130,Sneha Das,Kochi,Kerala,Running Shoes,Footwear,1,2999,0,2999.0,Net Banking,Delivered
+1367,2026-06-29,CUST0058,Anitha Das,Pune,Maharashtra,Backpack,Accessories,2,1350,0,2700.0,Credit Card,Delivered
+1368,2026-06-08,CUST0216,Anitha Das,Bengaluru,Karnataka,T-Shirt,Clothing,5,499,0,2495.0,UPI,Delivered
+1369,2026-10-09,CUST0050,Sneha Raj,Kochi,Kerala,Keyboard,Electronics,3,1200,10,3240.0,Net Banking,Delivered
+1370,2026-11-04,CUST0150,Anitha Nair,Pune,Maharashtra,Desk Lamp,Home,2,899,0,1798.0,UPI,Delivered
+1371,2026-07-01,CUST0236,Suresh Iyer,Kochi,Kerala,Running Shoes,Footwear,2,2999,0,5998.0,UPI,Delivered
+1372,2026-09-25,CUST0003,Karthik Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,UPI,Delivered
+1373,2026-01-22,CUST0087,Arun Iyer,Delhi,Delhi,Pen Set,Stationery,4,150,0,600.0,Net Banking,Delivered
+1374,2026-02-23,CUST0116,Imran Iyer,Mumbai,Maharashtra,Backpack,Accessories,3,1350,5,3847.5,Debit Card,Shipped
+1375,2026-03-21,CUST0023,Lakshmi Raj,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,Net Banking,Delivered
+1376,2026-09-30,CUST0045,Sneha Iyer,Hyderabad,Telangana,Pen Set,Stationery,3,150,5,427.5,UPI,Cancelled
+1377,2026-08-08,CUST0245,Lakshmi Nair,Madurai,Tamil Nadu,Headphones,Electronics,2,2499,5,4748.1,Debit Card,Cancelled
+1378,2026-09-24,CUST0001,Anitha Raj,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,COD,Shipped
+1379,2026-08-15,CUST0094,Priya Nair,Kochi,Kerala,Keyboard,Electronics,2,1200,0,2400.0,Credit Card,Delivered
+1380,2026-11-22,CUST0225,Sneha Nair,Kochi,Kerala,Headphones,Electronics,2,2499,10,4498.2,UPI,Shipped
+1381,2026-06-30,CUST0080,Divya Reddy,Pune,Maharashtra,Wireless Mouse,Electronics,2,540,10,972.0,COD,Delivered
+1382,2026-03-19,CUST0009,Anitha Khan,Coimbatore,Tamil Nadu,Pen Set,Stationery,3,150,10,405.0,Credit Card,Delivered
+1383,2026-04-02,CUST0213,Rahul Sharma,Pune,Maharashtra,Backpack,Accessories,1,1350,0,1350.0,COD,Cancelled
+1384,2026-07-29,CUST0034,Vijay Das,Coimbatore,Tamil Nadu,Running Shoes,Footwear,4,2999,15,10196.6,Credit Card,Delivered
+1385,2026-01-29,CUST0209,Arun Nair,Pune,Maharashtra,Backpack,Accessories,3,1350,0,4050.0,UPI,Delivered
+1386,2026-02-10,CUST0063,Sneha Raj,Hyderabad,Telangana,Pen Set,Stationery,3,150,0,450.0,Credit Card,Delivered
+1387,2026-03-06,CUST0232,Priya Reddy,Mumbai,Maharashtra,Water Bottle,Home,1,399,5,379.05,COD,Delivered
+1388,2026-07-06,CUST0194,Anitha Raj,Delhi,Delhi,Pen Set,Stationery,2,150,5,285.0,Credit Card,Delivered
+1389,2026-08-08,CUST0051,Vijay Khan,Pune,Maharashtra,T-Shirt,Clothing,2,499,10,898.2,Net Banking,Returned
+1390,2026-09-17,CUST0137,Imran Kumar,Bengaluru,Karnataka,Headphones,Electronics,3,2499,15,6372.45,Credit Card,Delivered
+1391,2026-05-01,CUST0148,Karthik Iyer,Madurai,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,Net Banking,Delivered
+1392,2026-07-22,CUST0109,Sneha Das,Mumbai,Maharashtra,Notebook,Stationery,5,60,0,300.0,UPI,Shipped
+1393,2026-06-10,CUST0130,Sneha Das,Kochi,Kerala,Keyboard,Electronics,2,1200,0,2400.0,Net Banking,Delivered
+1394,2026-05-03,CUST0219,Suresh Sharma,Pune,Maharashtra,T-Shirt,Clothing,4,499,15,1696.6,Debit Card,Shipped
+1395,2026-04-02,CUST0213,Rahul Sharma,Delhi,Delhi,Water Bottle,Home,2,399,0,798.0,UPI,Delivered
+1396,2026-05-27,CUST0017,Divya Iyer,Kochi,Kerala,Desk Lamp,Home,4,899,5,3416.2,COD,Delivered
+1397,2026-04-08,CUST0005,Arun Raj,Delhi,Delhi,Headphones,Electronics,2,2499,0,4998.0,Net Banking,Delivered
+1398,2026-03-15,CUST0216,Anitha Das,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,5,2562.15,Debit Card,Delivered
+1399,2026-02-28,CUST0221,Priya Nair,Pune,Maharashtra,Running Shoes,Footwear,3,2999,10,8097.3,UPI,Delivered
+1400,2026-09-25,CUST0146,Meena Khan,Hyderabad,Telangana,Desk Lamp,Home,3,899,0,2697.0,Credit Card,Delivered
+1401,2026-05-06,CUST0199,Anitha Raj,Chennai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,Debit Card,Shipped
+1402,2026-01-22,CUST0039,Lakshmi Iyer,Bengaluru,Karnataka,Keyboard,Electronics,2,1200,5,2280.0,Debit Card,Delivered
+1403,2026-09-08,CUST0183,Vijay Reddy,Delhi,Delhi,Desk Lamp,Home,2,899,5,1708.1,COD,Shipped
+1404,2026-11-03,CUST0008,Vijay Kumar,Hyderabad,Telangana,Running Shoes,Footwear,4,2999,15,10196.6,Debit Card,Delivered
+1405,2026-09-29,CUST0120,Lakshmi Kumar,Coimbatore,Tamil Nadu,Backpack,Accessories,1,1350,5,1282.5,Net Banking,Delivered
+1406,2026-03-30,CUST0095,Anitha Nair,Kochi,Kerala,Wireless Mouse,Electronics,1,540,5,513.0,UPI,Cancelled
+1407,2026-03-31,CUST0006,Anitha Reddy,Coimbatore,Tamil Nadu,Notebook,Stationery,1,60,0,60.0,Credit Card,Shipped
+1408,2026-03-07,CUST0065,Anitha Raj,Hyderabad,Telangana,T-Shirt,Clothing,3,499,5,1422.15,COD,Delivered
+1409,2026-02-15,CUST0162,Karthik Sharma,Mumbai,Maharashtra,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Cancelled
+1410,2026-04-06,CUST0196,Suresh Khan,Coimbatore,Tamil Nadu,Running Shoes,Footwear,1,2999,5,2849.05,Debit Card,Returned
+1411,2026-08-08,CUST0097,Suresh Sharma,Mumbai,Maharashtra,Water Bottle,Home,5,399,0,1995.0,Credit Card,Delivered
+1412,2026-03-07,CUST0099,Sneha Nair,Hyderabad,Telangana,Running Shoes,Footwear,2,2999,0,5998.0,Debit Card,Returned
+1413,2026-01-25,CUST0117,Lakshmi Nair,Mumbai,Maharashtra,Keyboard,Electronics,1,1200,0,1200.0,UPI,Delivered
+1414,2026-01-25,CUST0170,Anitha Reddy,Madurai,Tamil Nadu,T-Shirt,Clothing,5,499,5,2370.25,Debit Card,Delivered
+1415,2026-06-21,CUST0024,Sneha Sharma,Delhi,Delhi,Backpack,Accessories,2,1350,0,2700.0,UPI,Delivered
+1416,2026-03-23,CUST0024,Sneha Sharma,Coimbatore,Tamil Nadu,Headphones,Electronics,3,2499,15,6372.45,Net Banking,Cancelled
+1417,2026-08-16,CUST0138,Rahul Iyer,Pune,Maharashtra,Pen Set,Stationery,2,150,0,300.0,UPI,Delivered
+1418,2026-01-08,CUST0240,Meena Raj,Hyderabad,Telangana,Desk Lamp,Home,5,899,15,3820.75,Debit Card,Delivered
+1419,2026-07-03,CUST0050,Sneha Raj,Mumbai,Maharashtra,T-Shirt,Clothing,2,499,10,898.2,Debit Card,Delivered
+1420,2026-09-26,CUST0140,Vijay Reddy,Bengaluru,Karnataka,Water Bottle,Home,5,399,0,1995.0,Debit Card,Returned
+1421,2026-07-17,CUST0159,Divya Raj,Bengaluru,Karnataka,Notebook,Stationery,2,60,15,102.0,Credit Card,Cancelled
+1422,2026-11-20,CUST0163,Lakshmi Raj,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,0,1620.0,UPI,Delivered
+1423,2026-06-08,CUST0121,Meena Sharma,Kochi,Kerala,Pen Set,Stationery,2,150,0,300.0,Credit Card,Delivered
+1424,2026-10-10,CUST0240,Meena Raj,Mumbai,Maharashtra,T-Shirt,Clothing,4,499,0,1996.0,Debit Card,Cancelled
+1425,2026-09-17,CUST0157,Suresh Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,UPI,Delivered
+1426,2026-03-14,CUST0079,Vijay Sharma,Hyderabad,Telangana,Backpack,Accessories,1,1350,10,1215.0,Net Banking,Shipped
+1427,2026-07-09,CUST0199,Anitha Raj,Chennai,Tamil Nadu,Headphones,Electronics,1,2499,0,2499.0,UPI,Returned
+1428,2026-04-08,CUST0219,Suresh Sharma,Mumbai,Maharashtra,Keyboard,Electronics,3,1200,10,3240.0,COD,Cancelled
+1429,2026-06-27,CUST0060,Vijay Nair,Kochi,Kerala,Headphones,Electronics,2,2499,5,4748.1,UPI,Delivered
+1430,2026-06-29,CUST0236,Suresh Iyer,Kochi,Kerala,Desk Lamp,Home,2,899,5,1708.1,Net Banking,Delivered
+1431,2026-08-09,CUST0137,Imran Kumar,Kochi,Kerala,T-Shirt,Clothing,1,499,5,474.05,Credit Card,Delivered
+1432,2026-07-30,CUST0048,Priya Khan,Hyderabad,Telangana,Backpack,Accessories,3,1350,0,4050.0,Credit Card,Delivered
+1433,2026-02-14,CUST0180,Lakshmi Raj,Hyderabad,Telangana,Backpack,Accessories,4,1350,0,5400.0,Net Banking,Delivered
+1434,2026-01-18,CUST0250,Divya Iyer,Madurai,Tamil Nadu,Headphones,Electronics,2,2499,5,4748.1,Net Banking,Delivered
+1435,2026-05-07,CUST0058,Anitha Das,Mumbai,Maharashtra,T-Shirt,Clothing,5,499,15,2120.75,UPI,Shipped
+1436,2026-01-21,CUST0113,Arun Raj,Mumbai,Maharashtra,Headphones,Electronics,1,2499,0,2499.0,UPI,Cancelled
+1437,2026-02-06,CUST0052,Vijay Sharma,Mumbai,Maharashtra,Wireless Mouse,Electronics,4,540,5,2052.0,Debit Card,Delivered
+1438,2026-06-17,CUST0060,Vijay Nair,Bengaluru,Karnataka,Backpack,Accessories,1,1350,5,1282.5,UPI,Delivered
+1439,2026-04-01,CUST0119,Divya Kumar,Hyderabad,Telangana,Headphones,Electronics,2,2499,5,4748.1,Credit Card,Delivered
+1440,2026-01-31,CUST0009,Anitha Khan,Madurai,Tamil Nadu,Keyboard,Electronics,5,1200,5,5700.0,UPI,Shipped
+1441,2026-07-30,CUST0042,Suresh Raj,Pune,Maharashtra,Notebook,Stationery,2,60,0,120.0,Debit Card,Delivered
+1442,2026-07-20,CUST0077,Karthik Das,Kochi,Kerala,T-Shirt,Clothing,1,499,0,499.0,COD,Delivered
+1443,2026-03-25,CUST0005,Arun Raj,Madurai,Tamil Nadu,Backpack,Accessories,4,1350,5,5130.0,Credit Card,Delivered
+1444,2026-05-29,CUST0009,Anitha Khan,Kochi,Kerala,Backpack,Accessories,4,1350,0,5400.0,Net Banking,Delivered
+1445,2026-10-24,CUST0120,Lakshmi Kumar,Madurai,Tamil Nadu,Water Bottle,Home,4,399,0,1596.0,UPI,Shipped
+1446,2026-11-18,CUST0220,Priya Reddy,Delhi,Delhi,Notebook,Stationery,4,60,0,240.0,COD,Delivered
+1447,2026-02-04,CUST0058,Anitha Das,Chennai,Tamil Nadu,T-Shirt,Clothing,5,499,5,2370.25,Debit Card,Delivered
+1448,2026-02-21,CUST0181,Karthik Sharma,Bengaluru,Karnataka,Pen Set,Stationery,1,150,5,142.5,UPI,Cancelled
+1449,2026-11-29,CUST0200,Divya Reddy,Madurai,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,COD,Shipped
+1450,2026-10-24,CUST0021,Imran Nair,Hyderabad,Telangana,Water Bottle,Home,5,399,5,1895.25,UPI,Delivered
+1451,2026-07-25,CUST0126,Suresh Kumar,Coimbatore,Tamil Nadu,Keyboard,Electronics,3,1200,0,3600.0,Net Banking,Returned
+1452,2026-02-09,CUST0240,Meena Raj,Delhi,Delhi,Wireless Mouse,Electronics,1,540,15,459.0,UPI,Delivered
+1453,2026-08-11,CUST0065,Anitha Raj,Madurai,Tamil Nadu,Headphones,Electronics,2,2499,5,4748.1,COD,Delivered
+1454,2026-02-02,CUST0055,Meena Sharma,Pune,Maharashtra,Pen Set,Stationery,3,150,5,427.5,UPI,Delivered
+1455,2026-02-02,CUST0071,Suresh Raj,Chennai,Tamil Nadu,Water Bottle,Home,4,399,10,1436.4,UPI,Delivered
+1456,2026-02-06,CUST0204,Lakshmi Kumar,Kochi,Kerala,Backpack,Accessories,5,1350,0,6750.0,COD,Delivered
+1457,2026-09-19,CUST0055,Meena Sharma,Madurai,Tamil Nadu,Backpack,Accessories,4,1350,10,4860.0,UPI,Delivered
+1458,2026-02-10,CUST0013,Anitha Nair,Bengaluru,Karnataka,T-Shirt,Clothing,5,499,0,2495.0,Credit Card,Delivered
+1459,2026-10-31,CUST0225,Sneha Nair,Madurai,Tamil Nadu,Desk Lamp,Home,4,899,5,3416.2,Debit Card,Delivered
+1460,2026-05-27,CUST0052,Vijay Sharma,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,15,1696.6,Net Banking,Returned
+1461,2026-10-08,CUST0047,Anitha Sharma,Madurai,Tamil Nadu,Pen Set,Stationery,1,150,15,127.5,Credit Card,Delivered
+1462,2026-03-28,CUST0184,Sneha Sharma,Mumbai,Maharashtra,Keyboard,Electronics,3,1200,0,3600.0,COD,Delivered
+1463,2026-09-05,CUST0094,Priya Nair,Kochi,Kerala,Headphones,Electronics,3,2499,0,7497.0,Credit Card,Delivered
+1464,2026-03-04,CUST0008,Vijay Kumar,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,UPI,Cancelled
+1465,2026-05-16,CUST0089,Arun Nair,Kochi,Kerala,Running Shoes,Footwear,3,2999,15,7647.45,COD,Delivered
+1466,2026-10-11,CUST0030,Suresh Reddy,Hyderabad,Telangana,Backpack,Accessories,2,1350,0,2700.0,Net Banking,Delivered
+1467,2026-03-09,CUST0223,Vijay Das,Coimbatore,Tamil Nadu,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Delivered
+1468,2026-09-29,CUST0007,Meena Iyer,Madurai,Tamil Nadu,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Delivered
+1469,2026-02-14,CUST0195,Anitha Nair,Madurai,Tamil Nadu,Pen Set,Stationery,1,150,0,150.0,Net Banking,Delivered
+1470,2026-05-06,CUST0066,Suresh Sharma,Chennai,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,Debit Card,Delivered
+1471,2026-10-09,CUST0194,Anitha Raj,Delhi,Delhi,Notebook,Stationery,5,60,15,255.0,UPI,Delivered
+1472,2026-03-15,CUST0152,Meena Das,Coimbatore,Tamil Nadu,Headphones,Electronics,5,2499,0,12495.0,Net Banking,Delivered
+1473,2026-09-05,CUST0062,Priya Sharma,Bengaluru,Karnataka,Desk Lamp,Home,1,899,5,854.05,Debit Card,Delivered
+1474,2026-05-07,CUST0147,Priya Raj,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,10,1458.0,Debit Card,Delivered
+1475,2026-05-13,CUST0242,Arun Iyer,Delhi,Delhi,Headphones,Electronics,3,2499,0,7497.0,Credit Card,Shipped
+1476,2026-01-11,CUST0152,Meena Das,Mumbai,Maharashtra,Running Shoes,Footwear,3,2999,10,8097.3,Net Banking,Delivered
+1477,2026-11-18,CUST0117,Lakshmi Nair,Kochi,Kerala,Keyboard,Electronics,1,1200,0,1200.0,UPI,Delivered
+1478,2026-09-15,CUST0097,Suresh Sharma,Pune,Maharashtra,Backpack,Accessories,1,1350,0,1350.0,UPI,Delivered
+1479,2026-01-01,CUST0232,Priya Reddy,Mumbai,Maharashtra,Water Bottle,Home,1,399,15,339.15,Net Banking,Shipped
+1480,2026-07-22,CUST0093,Arun Raj,Madurai,Tamil Nadu,Notebook,Stationery,3,60,0,180.0,Net Banking,Delivered
+1481,2026-06-12,CUST0158,Anitha Raj,Mumbai,Maharashtra,Backpack,Accessories,1,1350,10,1215.0,UPI,Delivered
+1482,2026-03-18,CUST0193,Arun Kumar,Madurai,Tamil Nadu,Keyboard,Electronics,1,1200,10,1080.0,Debit Card,Shipped
+1483,2026-05-14,CUST0109,Sneha Das,Kochi,Kerala,Desk Lamp,Home,4,899,0,3596.0,Credit Card,Delivered
+1484,2026-03-22,CUST0192,Suresh Raj,Hyderabad,Telangana,Notebook,Stationery,2,60,5,114.0,UPI,Delivered
+1485,2026-06-09,CUST0087,Arun Iyer,Madurai,Tamil Nadu,Notebook,Stationery,3,60,0,180.0,Net Banking,Delivered
+1486,2026-09-07,CUST0144,Meena Raj,Hyderabad,Telangana,Water Bottle,Home,5,399,15,1695.75,UPI,Shipped
+1487,2026-10-31,CUST0150,Anitha Nair,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,10,1796.4,Credit Card,Delivered
+1488,2026-09-24,CUST0234,Imran Raj,Coimbatore,Tamil Nadu,Water Bottle,Home,3,399,0,1197.0,Net Banking,Delivered
+1489,2026-10-01,CUST0210,Meena Reddy,Kochi,Kerala,Wireless Mouse,Electronics,3,540,0,1620.0,UPI,Delivered
+1490,2026-06-05,CUST0242,Arun Iyer,Delhi,Delhi,Water Bottle,Home,1,399,5,379.05,COD,Shipped
+1491,2026-10-02,CUST0145,Meena Nair,Madurai,Tamil Nadu,Pen Set,Stationery,1,150,5,142.5,Credit Card,Delivered
+1492,2026-03-06,CUST0082,Rahul Iyer,Pune,Maharashtra,Running Shoes,Footwear,4,2999,0,11996.0,Credit Card,Delivered
+1493,2026-06-14,CUST0215,Priya Reddy,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,3,540,10,1458.0,Net Banking,Delivered
+1494,2026-04-25,CUST0110,Priya Reddy,Pune,Maharashtra,T-Shirt,Clothing,5,499,0,2495.0,Credit Card,Delivered
+1495,2026-01-22,CUST0030,Suresh Reddy,Pune,Maharashtra,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1496,2026-10-19,CUST0249,Priya Nair,Kochi,Kerala,Keyboard,Electronics,3,1200,10,3240.0,Net Banking,Delivered
+1497,2026-11-05,CUST0192,Suresh Raj,Madurai,Tamil Nadu,Headphones,Electronics,1,2499,15,2124.15,UPI,Shipped
+1498,2026-02-11,CUST0248,Anitha Kumar,Pune,Maharashtra,Water Bottle,Home,3,399,15,1017.45,UPI,Delivered
+1499,2026-01-26,CUST0066,Suresh Sharma,Delhi,Delhi,Notebook,Stationery,1,60,0,60.0,UPI,Delivered
+1500,2026-02-09,CUST0160,Anitha Kumar,Kochi,Kerala,Running Shoes,Footwear,3,2999,0,8997.0,COD,Delivered
+1501,2026-03-27,CUST0107,Priya Nair,Bengaluru,Karnataka,Backpack,Accessories,3,1350,0,4050.0,UPI,Delivered
+1502,2026-03-31,CUST0208,Arun Kumar,Kochi,Kerala,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Delivered
+1503,2026-04-09,CUST0021,Imran Nair,Bengaluru,Karnataka,Notebook,Stationery,1,60,0,60.0,Credit Card,Delivered
+1504,2026-08-16,CUST0177,Imran Sharma,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,Debit Card,Delivered
+1505,2026-01-11,CUST0166,Priya Kumar,Coimbatore,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,Net Banking,Returned
+1506,2026-02-28,CUST0043,Lakshmi Khan,Kochi,Kerala,Backpack,Accessories,1,1350,5,1282.5,COD,Shipped
+1507,2026-10-01,CUST0080,Divya Reddy,Coimbatore,Tamil Nadu,Running Shoes,Footwear,5,2999,0,14995.0,UPI,Delivered
+1508,2026-05-04,CUST0067,Lakshmi Kumar,Kochi,Kerala,Water Bottle,Home,1,399,0,399.0,Credit Card,Returned
+1509,2026-06-17,CUST0180,Lakshmi Raj,Mumbai,Maharashtra,Desk Lamp,Home,4,899,10,3236.4,Net Banking,Cancelled
+1510,2026-09-03,CUST0154,Sneha Iyer,Hyderabad,Telangana,Headphones,Electronics,3,2499,5,7122.15,COD,Delivered
+1511,2026-07-13,CUST0182,Vijay Nair,Coimbatore,Tamil Nadu,Backpack,Accessories,1,1350,0,1350.0,Credit Card,Delivered
+1512,2026-11-04,CUST0057,Sneha Khan,Bengaluru,Karnataka,Running Shoes,Footwear,1,2999,5,2849.05,Debit Card,Delivered
+1513,2026-01-06,CUST0116,Imran Iyer,Mumbai,Maharashtra,Running Shoes,Footwear,2,2999,15,5098.3,Credit Card,Delivered
+1514,2026-05-12,CUST0229,Karthik Iyer,Hyderabad,Telangana,Keyboard,Electronics,2,1200,10,2160.0,Credit Card,Delivered
+1515,2026-07-30,CUST0132,Vijay Kumar,Bengaluru,Karnataka,Backpack,Accessories,4,1350,0,5400.0,Debit Card,Delivered
+1516,2026-05-15,CUST0103,Priya Kumar,Chennai,Tamil Nadu,Wireless Mouse,Electronics,3,540,10,1458.0,UPI,Delivered
+1517,2026-07-24,CUST0247,Priya Reddy,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,Credit Card,Returned
+1518,2026-11-08,CUST0058,Anitha Das,Madurai,Tamil Nadu,Wireless Mouse,Electronics,3,540,0,1620.0,COD,Delivered
+1519,2026-03-01,CUST0206,Sneha Khan,Bengaluru,Karnataka,Wireless Mouse,Electronics,4,540,15,1836.0,COD,Delivered
+1520,2026-05-31,CUST0057,Sneha Khan,Chennai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,UPI,Delivered
+1521,2026-06-20,CUST0169,Divya Das,Bengaluru,Karnataka,Backpack,Accessories,1,1350,5,1282.5,Net Banking,Delivered
+1522,2026-04-05,CUST0027,Vijay Sharma,Coimbatore,Tamil Nadu,Headphones,Electronics,2,2499,15,4248.3,Debit Card,Delivered
+1523,2026-03-16,CUST0211,Karthik Reddy,Coimbatore,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,Credit Card,Delivered
+1524,2026-09-08,CUST0097,Suresh Sharma,Delhi,Delhi,Keyboard,Electronics,3,1200,5,3420.0,Debit Card,Returned
+1525,2026-07-05,CUST0129,Arun Khan,Hyderabad,Telangana,Running Shoes,Footwear,1,2999,5,2849.05,UPI,Delivered
+1526,2026-09-03,CUST0154,Sneha Iyer,Kochi,Kerala,Water Bottle,Home,3,399,10,1077.3,Credit Card,Delivered
+1527,2026-06-04,CUST0159,Divya Raj,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,10,898.2,COD,Delivered
+1528,2026-09-15,CUST0135,Imran Raj,Hyderabad,Telangana,T-Shirt,Clothing,5,499,0,2495.0,Credit Card,Shipped
+1529,2026-02-04,CUST0203,Lakshmi Kumar,Bengaluru,Karnataka,T-Shirt,Clothing,2,499,0,998.0,UPI,Delivered
+1530,2026-02-05,CUST0014,Karthik Iyer,Bengaluru,Karnataka,Water Bottle,Home,4,399,0,1596.0,Credit Card,Cancelled
+1531,2026-05-14,CUST0224,Lakshmi Nair,Chennai,Tamil Nadu,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Cancelled
+1532,2026-06-04,CUST0044,Meena Sharma,Pune,Maharashtra,Headphones,Electronics,3,2499,5,7122.15,COD,Delivered
+1533,2026-06-07,CUST0081,Suresh Das,Bengaluru,Karnataka,Notebook,Stationery,4,60,0,240.0,COD,Shipped
+1534,2026-06-22,CUST0154,Sneha Iyer,Delhi,Delhi,Keyboard,Electronics,2,1200,0,2400.0,COD,Delivered
+1535,2026-05-18,CUST0140,Vijay Reddy,Hyderabad,Telangana,Backpack,Accessories,4,1350,15,4590.0,Credit Card,Delivered
+1536,2026-08-17,CUST0034,Vijay Das,Hyderabad,Telangana,Backpack,Accessories,3,1350,10,3645.0,Debit Card,Delivered
+1537,2026-07-10,CUST0225,Sneha Nair,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,UPI,Shipped
+1538,2026-09-07,CUST0201,Rahul Kumar,Hyderabad,Telangana,Keyboard,Electronics,1,1200,15,1020.0,COD,Delivered
+1539,2026-10-16,CUST0089,Arun Nair,Bengaluru,Karnataka,Keyboard,Electronics,1,1200,0,1200.0,Debit Card,Delivered
+1540,2026-10-28,CUST0092,Rahul Iyer,Bengaluru,Karnataka,Running Shoes,Footwear,5,2999,10,13495.5,COD,Delivered
+1541,2026-02-28,CUST0231,Arun Raj,Chennai,Tamil Nadu,Water Bottle,Home,1,399,15,339.15,Net Banking,Shipped
+1542,2026-09-15,CUST0119,Divya Kumar,Madurai,Tamil Nadu,Keyboard,Electronics,4,1200,0,4800.0,Credit Card,Delivered
+1543,2026-05-26,CUST0220,Priya Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,Debit Card,Delivered
+1544,2026-07-03,CUST0071,Suresh Raj,Hyderabad,Telangana,Headphones,Electronics,2,2499,0,4998.0,Credit Card,Cancelled
+1545,2026-08-09,CUST0146,Meena Khan,Bengaluru,Karnataka,Backpack,Accessories,4,1350,15,4590.0,Net Banking,Delivered
+1546,2026-11-30,CUST0077,Karthik Das,Pune,Maharashtra,Running Shoes,Footwear,3,2999,0,8997.0,Credit Card,Shipped
+1547,2026-08-10,CUST0193,Arun Kumar,Bengaluru,Karnataka,Headphones,Electronics,4,2499,0,9996.0,Credit Card,Delivered
+1548,2026-09-04,CUST0026,Lakshmi Khan,Bengaluru,Karnataka,Backpack,Accessories,4,1350,0,5400.0,Net Banking,Returned
+1549,2026-11-12,CUST0225,Sneha Nair,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,15,2040.0,Credit Card,Shipped
+1550,2026-08-05,CUST0186,Sneha Iyer,Hyderabad,Telangana,Pen Set,Stationery,4,150,10,540.0,UPI,Shipped
+1551,2026-04-26,CUST0044,Meena Sharma,Chennai,Tamil Nadu,Wireless Mouse,Electronics,2,540,15,918.0,COD,Delivered
+1552,2026-01-05,CUST0136,Karthik Reddy,Coimbatore,Tamil Nadu,Pen Set,Stationery,3,150,0,450.0,Debit Card,Delivered
+1553,2026-08-20,CUST0138,Rahul Iyer,Coimbatore,Tamil Nadu,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Delivered
+1554,2026-01-16,CUST0247,Priya Reddy,Chennai,Tamil Nadu,Headphones,Electronics,3,2499,15,6372.45,Debit Card,Delivered
+1555,2026-06-05,CUST0138,Rahul Iyer,Coimbatore,Tamil Nadu,Headphones,Electronics,5,2499,15,10620.75,Net Banking,Cancelled
+1556,2026-03-01,CUST0042,Suresh Raj,Mumbai,Maharashtra,Headphones,Electronics,5,2499,15,10620.75,Credit Card,Delivered
+1557,2026-06-04,CUST0197,Rahul Nair,Madurai,Tamil Nadu,Water Bottle,Home,5,399,0,1995.0,Debit Card,Delivered
+1558,2026-06-27,CUST0162,Karthik Sharma,Mumbai,Maharashtra,Notebook,Stationery,5,60,0,300.0,Credit Card,Delivered
+1559,2026-03-28,CUST0016,Rahul Iyer,Kochi,Kerala,Desk Lamp,Home,1,899,0,899.0,Credit Card,Delivered
+1560,2026-11-29,CUST0147,Priya Raj,Delhi,Delhi,Wireless Mouse,Electronics,3,540,0,1620.0,Net Banking,Delivered
+1561,2026-01-30,CUST0218,Vijay Iyer,Madurai,Tamil Nadu,Backpack,Accessories,5,1350,0,6750.0,Net Banking,Delivered
+1562,2026-04-10,CUST0184,Sneha Sharma,Coimbatore,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,COD,Delivered
+1563,2026-04-17,CUST0209,Arun Nair,Coimbatore,Tamil Nadu,Notebook,Stationery,4,60,0,240.0,Debit Card,Delivered
+1564,2026-07-17,CUST0040,Rahul Reddy,Delhi,Delhi,Headphones,Electronics,3,2499,10,6747.3,Net Banking,Cancelled
+1565,2026-08-16,CUST0125,Imran Iyer,Kochi,Kerala,Backpack,Accessories,4,1350,0,5400.0,Debit Card,Delivered
+1566,2026-04-05,CUST0125,Imran Iyer,Coimbatore,Tamil Nadu,Notebook,Stationery,3,60,10,162.0,COD,Delivered
+1567,2026-06-29,CUST0222,Rahul Raj,Kochi,Kerala,Backpack,Accessories,2,1350,15,2295.0,Credit Card,Delivered
+1568,2026-04-25,CUST0065,Anitha Raj,Delhi,Delhi,Headphones,Electronics,3,2499,0,7497.0,COD,Delivered
+1569,2026-08-19,CUST0111,Rahul Das,Mumbai,Maharashtra,Pen Set,Stationery,1,150,0,150.0,COD,Delivered
+1570,2026-08-14,CUST0236,Suresh Iyer,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,Net Banking,Delivered
+1571,2026-06-06,CUST0119,Divya Kumar,Kochi,Kerala,T-Shirt,Clothing,1,499,15,424.15,Credit Card,Delivered
+1572,2026-07-18,CUST0210,Meena Reddy,Bengaluru,Karnataka,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Delivered
+1573,2026-08-15,CUST0246,Vijay Khan,Hyderabad,Telangana,Backpack,Accessories,1,1350,0,1350.0,Debit Card,Delivered
+1574,2026-10-12,CUST0183,Vijay Reddy,Bengaluru,Karnataka,Backpack,Accessories,4,1350,0,5400.0,Debit Card,Shipped
+1575,2026-08-26,CUST0242,Arun Iyer,Mumbai,Maharashtra,Water Bottle,Home,1,399,10,359.1,COD,Delivered
+1576,2026-06-02,CUST0103,Priya Kumar,Bengaluru,Karnataka,Pen Set,Stationery,3,150,0,450.0,Debit Card,Returned
+1577,2026-10-15,CUST0182,Vijay Nair,Pune,Maharashtra,Water Bottle,Home,2,399,10,718.2,COD,Delivered
+1578,2026-11-02,CUST0010,Divya Reddy,Kochi,Kerala,Notebook,Stationery,1,60,0,60.0,UPI,Delivered
+1579,2026-08-22,CUST0140,Vijay Reddy,Pune,Maharashtra,Keyboard,Electronics,5,1200,0,6000.0,Credit Card,Delivered
+1580,2026-09-21,CUST0149,Meena Reddy,Coimbatore,Tamil Nadu,Keyboard,Electronics,3,1200,0,3600.0,Net Banking,Delivered
+1581,2026-10-07,CUST0145,Meena Nair,Delhi,Delhi,Water Bottle,Home,5,399,0,1995.0,UPI,Delivered
+1582,2026-10-29,CUST0127,Meena Das,Hyderabad,Telangana,Desk Lamp,Home,2,899,0,1798.0,Net Banking,Delivered
+1583,2026-04-11,CUST0004,Anitha Das,Madurai,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,UPI,Delivered
+1584,2026-11-20,CUST0082,Rahul Iyer,Madurai,Tamil Nadu,Backpack,Accessories,3,1350,15,3442.5,Net Banking,Delivered
+1585,2026-11-10,CUST0081,Suresh Das,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,4,540,0,2160.0,Debit Card,Delivered
+1586,2026-03-27,CUST0072,Divya Iyer,Bengaluru,Karnataka,Desk Lamp,Home,1,899,5,854.05,Net Banking,Delivered
+1587,2026-05-19,CUST0236,Suresh Iyer,Delhi,Delhi,Notebook,Stationery,4,60,10,216.0,Debit Card,Delivered
+1588,2026-04-28,CUST0212,Imran Khan,Bengaluru,Karnataka,Water Bottle,Home,1,399,5,379.05,COD,Delivered
+1589,2026-04-20,CUST0043,Lakshmi Khan,Hyderabad,Telangana,Keyboard,Electronics,1,1200,10,1080.0,Net Banking,Delivered
+1590,2026-04-04,CUST0068,Divya Das,Delhi,Delhi,Pen Set,Stationery,1,150,5,142.5,Credit Card,Delivered
+1591,2026-06-13,CUST0073,Lakshmi Khan,Madurai,Tamil Nadu,Headphones,Electronics,5,2499,0,12495.0,UPI,Delivered
+1592,2026-08-28,CUST0147,Priya Raj,Delhi,Delhi,Running Shoes,Footwear,2,2999,0,5998.0,Credit Card,Cancelled
+1593,2026-09-22,CUST0038,Lakshmi Sharma,Coimbatore,Tamil Nadu,Water Bottle,Home,4,399,0,1596.0,Net Banking,Delivered
+1594,2026-04-26,CUST0098,Rahul Das,Delhi,Delhi,Pen Set,Stationery,3,150,15,382.5,COD,Shipped
+1595,2026-03-24,CUST0086,Rahul Raj,Kochi,Kerala,Headphones,Electronics,5,2499,10,11245.5,Debit Card,Delivered
+1596,2026-10-28,CUST0243,Lakshmi Kumar,Madurai,Tamil Nadu,Desk Lamp,Home,2,899,10,1618.2,Net Banking,Shipped
+1597,2026-11-24,CUST0141,Karthik Nair,Coimbatore,Tamil Nadu,Running Shoes,Footwear,1,2999,0,2999.0,Credit Card,Delivered
+1598,2026-06-26,CUST0091,Karthik Nair,Hyderabad,Telangana,Water Bottle,Home,3,399,0,1197.0,UPI,Delivered
+1599,2026-04-26,CUST0203,Lakshmi Kumar,Chennai,Tamil Nadu,Wireless Mouse,Electronics,1,540,15,459.0,Net Banking,Shipped
+1600,2026-05-09,CUST0131,Lakshmi Das,Delhi,Delhi,Notebook,Stationery,4,60,5,228.0,Debit Card,Delivered
+1601,2026-05-06,CUST0223,Vijay Das,Madurai,Tamil Nadu,Backpack,Accessories,5,1350,5,6412.5,Net Banking,Delivered
+1602,2026-06-12,CUST0144,Meena Raj,Madurai,Tamil Nadu,Notebook,Stationery,5,60,0,300.0,Debit Card,Delivered
+1603,2026-01-09,CUST0021,Imran Nair,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,Credit Card,Delivered
+1604,2026-01-22,CUST0064,Divya Raj,Mumbai,Maharashtra,Wireless Mouse,Electronics,5,540,0,2700.0,Debit Card,Delivered
+1605,2026-03-03,CUST0115,Anitha Reddy,Pune,Maharashtra,Keyboard,Electronics,1,1200,0,1200.0,Debit Card,Cancelled
+1606,2026-04-02,CUST0015,Karthik Kumar,Madurai,Tamil Nadu,Water Bottle,Home,1,399,0,399.0,COD,Delivered
+1607,2026-10-09,CUST0244,Arun Kumar,Kochi,Kerala,Water Bottle,Home,3,399,0,1197.0,Credit Card,Delivered
+1608,2026-08-10,CUST0059,Meena Nair,Madurai,Tamil Nadu,Pen Set,Stationery,4,150,15,510.0,Debit Card,Delivered
+1609,2026-10-24,CUST0249,Priya Nair,Delhi,Delhi,Keyboard,Electronics,1,1200,15,1020.0,Debit Card,Delivered
+1610,2026-08-26,CUST0231,Arun Raj,Hyderabad,Telangana,Wireless Mouse,Electronics,1,540,5,513.0,Net Banking,Delivered
+1611,2026-02-07,CUST0078,Meena Iyer,Delhi,Delhi,Headphones,Electronics,4,2499,15,8496.6,UPI,Delivered
+1612,2026-02-26,CUST0100,Vijay Raj,Pune,Maharashtra,T-Shirt,Clothing,2,499,15,848.3,UPI,Shipped
+1613,2026-07-26,CUST0230,Meena Das,Madurai,Tamil Nadu,Backpack,Accessories,4,1350,0,5400.0,UPI,Shipped
+1614,2026-02-11,CUST0192,Suresh Raj,Mumbai,Maharashtra,Notebook,Stationery,1,60,0,60.0,COD,Shipped
+1615,2026-11-08,CUST0164,Sneha Iyer,Hyderabad,Telangana,T-Shirt,Clothing,4,499,15,1696.6,UPI,Delivered
+1616,2026-02-11,CUST0053,Meena Khan,Mumbai,Maharashtra,Pen Set,Stationery,1,150,5,142.5,Net Banking,Returned
+1617,2026-04-30,CUST0064,Divya Raj,Pune,Maharashtra,Desk Lamp,Home,1,899,0,899.0,UPI,Delivered
+1618,2026-05-24,CUST0040,Rahul Reddy,Bengaluru,Karnataka,Water Bottle,Home,4,399,0,1596.0,COD,Cancelled
+1619,2026-10-30,CUST0237,Lakshmi Khan,Pune,Maharashtra,Headphones,Electronics,1,2499,10,2249.1,Debit Card,Delivered
+1620,2026-05-04,CUST0179,Karthik Khan,Delhi,Delhi,Pen Set,Stationery,1,150,5,142.5,Debit Card,Delivered
+1621,2026-04-11,CUST0115,Anitha Reddy,Kochi,Kerala,Headphones,Electronics,1,2499,0,2499.0,Net Banking,Delivered
+1622,2026-04-16,CUST0029,Suresh Khan,Coimbatore,Tamil Nadu,Desk Lamp,Home,5,899,0,4495.0,UPI,Shipped
+1623,2026-11-27,CUST0209,Arun Nair,Pune,Maharashtra,Headphones,Electronics,3,2499,0,7497.0,COD,Shipped
+1624,2026-06-10,CUST0214,Vijay Sharma,Chennai,Tamil Nadu,Pen Set,Stationery,1,150,0,150.0,Credit Card,Cancelled
+1625,2026-08-21,CUST0235,Priya Iyer,Coimbatore,Tamil Nadu,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Delivered
+1626,2026-09-16,CUST0050,Sneha Raj,Bengaluru,Karnataka,Keyboard,Electronics,3,1200,0,3600.0,UPI,Delivered
+1627,2026-11-26,CUST0049,Anitha Sharma,Hyderabad,Telangana,Water Bottle,Home,4,399,10,1436.4,Credit Card,Delivered
+1628,2026-11-05,CUST0234,Imran Raj,Mumbai,Maharashtra,Headphones,Electronics,3,2499,0,7497.0,UPI,Delivered
+1629,2026-10-23,CUST0050,Sneha Raj,Kochi,Kerala,Notebook,Stationery,4,60,0,240.0,Credit Card,Delivered
+1630,2026-10-31,CUST0232,Priya Reddy,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,0,2400.0,COD,Delivered
+1631,2026-08-05,CUST0127,Meena Das,Coimbatore,Tamil Nadu,Desk Lamp,Home,1,899,15,764.15,Net Banking,Delivered
+1632,2026-08-01,CUST0208,Arun Kumar,Coimbatore,Tamil Nadu,Pen Set,Stationery,5,150,10,675.0,Debit Card,Returned
+1633,2026-05-18,CUST0057,Sneha Khan,Coimbatore,Tamil Nadu,Water Bottle,Home,3,399,10,1077.3,UPI,Delivered
+1634,2026-02-19,CUST0156,Karthik Raj,Coimbatore,Tamil Nadu,Keyboard,Electronics,1,1200,0,1200.0,Debit Card,Delivered
+1635,2026-03-08,CUST0033,Imran Das,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,3,540,5,1539.0,Debit Card,Delivered
+1636,2026-10-18,CUST0165,Meena Das,Bengaluru,Karnataka,Running Shoes,Footwear,4,2999,5,11396.2,Credit Card,Delivered
+1637,2026-03-10,CUST0154,Sneha Iyer,Kochi,Kerala,Water Bottle,Home,2,399,0,798.0,Debit Card,Delivered
+1638,2026-01-23,CUST0101,Meena Reddy,Hyderabad,Telangana,Running Shoes,Footwear,1,2999,0,2999.0,Credit Card,Delivered
+1639,2026-02-11,CUST0247,Priya Reddy,Coimbatore,Tamil Nadu,Pen Set,Stationery,1,150,0,150.0,UPI,Delivered
+1640,2026-05-07,CUST0135,Imran Raj,Madurai,Tamil Nadu,Wireless Mouse,Electronics,4,540,0,2160.0,Net Banking,Delivered
+1641,2026-06-24,CUST0097,Suresh Sharma,Pune,Maharashtra,Running Shoes,Footwear,4,2999,10,10796.4,COD,Delivered
+1642,2026-02-05,CUST0110,Priya Reddy,Delhi,Delhi,Desk Lamp,Home,3,899,0,2697.0,Debit Card,Shipped
+1643,2026-04-14,CUST0102,Priya Raj,Madurai,Tamil Nadu,Keyboard,Electronics,1,1200,5,1140.0,Net Banking,Shipped
+1644,2026-11-22,CUST0250,Divya Iyer,Madurai,Tamil Nadu,Running Shoes,Footwear,4,2999,0,11996.0,UPI,Delivered
+1645,2026-09-06,CUST0176,Arun Das,Chennai,Tamil Nadu,Desk Lamp,Home,1,899,0,899.0,Credit Card,Delivered
+1646,2026-06-07,CUST0212,Imran Khan,Madurai,Tamil Nadu,Pen Set,Stationery,4,150,15,510.0,COD,Delivered
+1647,2026-01-04,CUST0188,Arun Das,Kochi,Kerala,T-Shirt,Clothing,3,499,0,1497.0,Net Banking,Delivered
+1648,2026-06-11,CUST0071,Suresh Raj,Pune,Maharashtra,Notebook,Stationery,2,60,0,120.0,Net Banking,Delivered
+1649,2026-06-01,CUST0090,Lakshmi Kumar,Pune,Maharashtra,T-Shirt,Clothing,1,499,0,499.0,Debit Card,Delivered
+1650,2026-10-25,CUST0006,Anitha Reddy,Hyderabad,Telangana,Pen Set,Stationery,4,150,5,570.0,UPI,Delivered
+1651,2026-07-15,CUST0250,Divya Iyer,Madurai,Tamil Nadu,Keyboard,Electronics,4,1200,0,4800.0,Credit Card,Delivered
+1652,2026-10-15,CUST0096,Divya Nair,Kochi,Kerala,T-Shirt,Clothing,2,499,0,998.0,COD,Delivered
+1653,2026-11-13,CUST0109,Sneha Das,Mumbai,Maharashtra,Backpack,Accessories,1,1350,0,1350.0,Net Banking,Cancelled
+1654,2026-11-10,CUST0116,Imran Iyer,Madurai,Tamil Nadu,Pen Set,Stationery,1,150,10,135.0,Net Banking,Delivered
+1655,2026-02-20,CUST0005,Arun Raj,Chennai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,Credit Card,Delivered
+1656,2026-01-19,CUST0222,Rahul Raj,Bengaluru,Karnataka,Backpack,Accessories,5,1350,10,6075.0,Net Banking,Delivered
+1657,2026-07-31,CUST0237,Lakshmi Khan,Chennai,Tamil Nadu,Headphones,Electronics,1,2499,0,2499.0,Net Banking,Delivered
+1658,2026-07-22,CUST0019,Lakshmi Sharma,Kochi,Kerala,Running Shoes,Footwear,3,2999,5,8547.15,Net Banking,Delivered
+1659,2026-01-01,CUST0030,Suresh Reddy,Chennai,Tamil Nadu,Keyboard,Electronics,1,1200,0,1200.0,Net Banking,Delivered
+1660,2026-06-16,CUST0184,Sneha Sharma,Hyderabad,Telangana,Headphones,Electronics,1,2499,0,2499.0,Debit Card,Returned
+1661,2026-04-24,CUST0171,Karthik Iyer,Pune,Maharashtra,Headphones,Electronics,4,2499,5,9496.2,Debit Card,Delivered
+1662,2026-01-01,CUST0084,Sneha Kumar,Chennai,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,COD,Delivered
+1663,2026-05-28,CUST0094,Priya Nair,Delhi,Delhi,Headphones,Electronics,5,2499,5,11870.25,Net Banking,Delivered
+1664,2026-01-10,CUST0186,Sneha Iyer,Delhi,Delhi,Headphones,Electronics,1,2499,0,2499.0,Debit Card,Shipped
+1665,2026-04-25,CUST0184,Sneha Sharma,Hyderabad,Telangana,Pen Set,Stationery,3,150,5,427.5,UPI,Delivered
+1666,2026-10-07,CUST0234,Imran Raj,Bengaluru,Karnataka,Desk Lamp,Home,2,899,0,1798.0,Net Banking,Delivered
+1667,2026-09-18,CUST0071,Suresh Raj,Madurai,Tamil Nadu,Desk Lamp,Home,5,899,0,4495.0,Net Banking,Shipped
+1668,2026-01-14,CUST0203,Lakshmi Kumar,Kochi,Kerala,Pen Set,Stationery,2,150,5,285.0,Debit Card,Delivered
+1669,2026-10-05,CUST0249,Priya Nair,Hyderabad,Telangana,Wireless Mouse,Electronics,1,540,10,486.0,Net Banking,Delivered
+1670,2026-05-21,CUST0183,Vijay Reddy,Delhi,Delhi,Notebook,Stationery,3,60,0,180.0,Net Banking,Delivered
+1671,2026-02-04,CUST0187,Imran Iyer,Mumbai,Maharashtra,Water Bottle,Home,3,399,5,1137.15,Debit Card,Shipped
+1672,2026-02-22,CUST0065,Anitha Raj,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,1,540,0,540.0,Net Banking,Shipped
+1673,2026-04-01,CUST0027,Vijay Sharma,Chennai,Tamil Nadu,Keyboard,Electronics,4,1200,15,4080.0,Debit Card,Delivered
+1674,2026-06-30,CUST0016,Rahul Iyer,Pune,Maharashtra,Running Shoes,Footwear,4,2999,0,11996.0,Debit Card,Returned
+1675,2026-08-23,CUST0137,Imran Kumar,Bengaluru,Karnataka,Running Shoes,Footwear,2,2999,15,5098.3,Credit Card,Delivered
+1676,2026-03-15,CUST0137,Imran Kumar,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,5,1896.2,Credit Card,Delivered
+1677,2026-05-08,CUST0163,Lakshmi Raj,Kochi,Kerala,Headphones,Electronics,5,2499,0,12495.0,Credit Card,Delivered
+1678,2026-06-23,CUST0105,Lakshmi Khan,Pune,Maharashtra,Wireless Mouse,Electronics,1,540,0,540.0,Debit Card,Delivered
+1679,2026-09-12,CUST0160,Anitha Kumar,Coimbatore,Tamil Nadu,Headphones,Electronics,5,2499,10,11245.5,Credit Card,Delivered
+1680,2026-05-18,CUST0134,Priya Nair,Hyderabad,Telangana,Water Bottle,Home,3,399,0,1197.0,COD,Delivered
+1681,2026-07-17,CUST0166,Priya Kumar,Hyderabad,Telangana,Notebook,Stationery,3,60,10,162.0,Debit Card,Delivered
+1682,2026-07-12,CUST0222,Rahul Raj,Coimbatore,Tamil Nadu,Headphones,Electronics,5,2499,0,12495.0,UPI,Cancelled
+1683,2026-09-06,CUST0034,Vijay Das,Chennai,Tamil Nadu,Water Bottle,Home,4,399,10,1436.4,Debit Card,Delivered
+1684,2026-03-26,CUST0022,Karthik Khan,Mumbai,Maharashtra,Running Shoes,Footwear,3,2999,15,7647.45,COD,Delivered
+1685,2026-07-06,CUST0233,Suresh Reddy,Hyderabad,Telangana,Backpack,Accessories,2,1350,15,2295.0,COD,Delivered
+1686,2026-02-20,CUST0178,Rahul Nair,Coimbatore,Tamil Nadu,Water Bottle,Home,1,399,5,379.05,Net Banking,Delivered
+1687,2026-04-18,CUST0057,Sneha Khan,Hyderabad,Telangana,Keyboard,Electronics,2,1200,0,2400.0,Credit Card,Delivered
+1688,2026-02-02,CUST0220,Priya Reddy,Mumbai,Maharashtra,Water Bottle,Home,4,399,10,1436.4,Debit Card,Shipped
+1689,2026-04-30,CUST0122,Vijay Iyer,Madurai,Tamil Nadu,Backpack,Accessories,2,1350,10,2430.0,UPI,Delivered
+1690,2026-11-14,CUST0001,Anitha Raj,Delhi,Delhi,Notebook,Stationery,5,60,0,300.0,Net Banking,Delivered
+1691,2026-04-30,CUST0115,Anitha Reddy,Kochi,Kerala,Backpack,Accessories,1,1350,0,1350.0,Credit Card,Delivered
+1692,2026-07-12,CUST0124,Imran Kumar,Delhi,Delhi,Running Shoes,Footwear,1,2999,15,2549.15,Credit Card,Shipped
+1693,2026-11-26,CUST0116,Imran Iyer,Bengaluru,Karnataka,Running Shoes,Footwear,5,2999,0,14995.0,Credit Card,Delivered
+1694,2026-08-24,CUST0214,Vijay Sharma,Bengaluru,Karnataka,Desk Lamp,Home,2,899,10,1618.2,Debit Card,Delivered
+1695,2026-05-22,CUST0241,Imran Iyer,Hyderabad,Telangana,Notebook,Stationery,1,60,0,60.0,Debit Card,Shipped
+1696,2026-06-07,CUST0081,Suresh Das,Pune,Maharashtra,Water Bottle,Home,3,399,0,1197.0,Debit Card,Delivered
+1697,2026-05-06,CUST0018,Karthik Iyer,Kochi,Kerala,Pen Set,Stationery,3,150,10,405.0,COD,Delivered
+1698,2026-03-29,CUST0062,Priya Sharma,Delhi,Delhi,Headphones,Electronics,4,2499,0,9996.0,Debit Card,Delivered
+1699,2026-03-04,CUST0002,Anitha Iyer,Hyderabad,Telangana,Headphones,Electronics,4,2499,0,9996.0,COD,Delivered
+1700,2026-04-26,CUST0130,Sneha Das,Mumbai,Maharashtra,Notebook,Stationery,2,60,10,108.0,COD,Shipped
+1701,2026-09-05,CUST0230,Meena Das,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,2,540,0,1080.0,Credit Card,Delivered
+1702,2026-05-15,CUST0147,Priya Raj,Pune,Maharashtra,Pen Set,Stationery,4,150,0,600.0,Credit Card,Returned
+1703,2026-06-05,CUST0086,Rahul Raj,Pune,Maharashtra,Wireless Mouse,Electronics,5,540,5,2565.0,UPI,Delivered
+1704,2026-05-22,CUST0055,Meena Sharma,Hyderabad,Telangana,Headphones,Electronics,1,2499,0,2499.0,Credit Card,Shipped
+1705,2026-08-27,CUST0071,Suresh Raj,Bengaluru,Karnataka,Keyboard,Electronics,1,1200,0,1200.0,Net Banking,Delivered
+1706,2026-05-31,CUST0183,Vijay Reddy,Coimbatore,Tamil Nadu,Desk Lamp,Home,5,899,5,4270.25,UPI,Delivered
+1707,2026-03-14,CUST0089,Arun Nair,Chennai,Tamil Nadu,Pen Set,Stationery,5,150,0,750.0,Credit Card,Delivered
+1708,2026-10-04,CUST0156,Karthik Raj,Pune,Maharashtra,Pen Set,Stationery,3,150,0,450.0,Credit Card,Delivered
+1709,2026-04-24,CUST0162,Karthik Sharma,Coimbatore,Tamil Nadu,Desk Lamp,Home,2,899,10,1618.2,Net Banking,Delivered
+1710,2026-07-27,CUST0113,Arun Raj,Hyderabad,Telangana,Water Bottle,Home,2,399,0,798.0,Debit Card,Delivered
+1711,2026-07-23,CUST0138,Rahul Iyer,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,Net Banking,Delivered
+1712,2026-07-13,CUST0198,Meena Iyer,Madurai,Tamil Nadu,Desk Lamp,Home,1,899,15,764.15,Debit Card,Delivered
+1713,2026-04-30,CUST0156,Karthik Raj,Hyderabad,Telangana,Backpack,Accessories,1,1350,5,1282.5,Credit Card,Returned
+1714,2026-01-03,CUST0153,Vijay Kumar,Delhi,Delhi,Notebook,Stationery,2,60,10,108.0,COD,Cancelled
+1715,2026-07-04,CUST0149,Meena Reddy,Mumbai,Maharashtra,Desk Lamp,Home,2,899,15,1528.3,COD,Delivered
+1716,2026-06-06,CUST0156,Karthik Raj,Delhi,Delhi,Water Bottle,Home,1,399,0,399.0,COD,Delivered
+1717,2026-01-20,CUST0120,Lakshmi Kumar,Chennai,Tamil Nadu,Notebook,Stationery,3,60,0,180.0,Credit Card,Delivered
+1718,2026-10-07,CUST0187,Imran Iyer,Bengaluru,Karnataka,T-Shirt,Clothing,4,499,0,1996.0,Credit Card,Delivered
+1719,2026-10-30,CUST0190,Vijay Raj,Hyderabad,Telangana,Notebook,Stationery,2,60,5,114.0,Credit Card,Cancelled
+1720,2026-08-15,CUST0237,Lakshmi Khan,Coimbatore,Tamil Nadu,Water Bottle,Home,2,399,15,678.3,COD,Delivered
+1721,2026-05-03,CUST0104,Vijay Reddy,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,Debit Card,Delivered
+1722,2026-09-10,CUST0103,Priya Kumar,Coimbatore,Tamil Nadu,Keyboard,Electronics,4,1200,0,4800.0,COD,Shipped
+1723,2026-04-18,CUST0115,Anitha Reddy,Delhi,Delhi,Pen Set,Stationery,5,150,5,712.5,UPI,Delivered
+1724,2026-10-23,CUST0153,Vijay Kumar,Bengaluru,Karnataka,Desk Lamp,Home,4,899,0,3596.0,Debit Card,Returned
+1725,2026-01-18,CUST0124,Imran Kumar,Hyderabad,Telangana,Running Shoes,Footwear,1,2999,0,2999.0,COD,Delivered
+1726,2026-06-30,CUST0150,Anitha Nair,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,0,998.0,UPI,Delivered
+1727,2026-10-31,CUST0096,Divya Nair,Delhi,Delhi,Pen Set,Stationery,3,150,0,450.0,UPI,Shipped
+1728,2026-06-30,CUST0077,Karthik Das,Madurai,Tamil Nadu,Keyboard,Electronics,3,1200,15,3060.0,COD,Delivered
+1729,2026-01-14,CUST0041,Lakshmi Kumar,Chennai,Tamil Nadu,Wireless Mouse,Electronics,4,540,15,1836.0,UPI,Cancelled
+1730,2026-06-07,CUST0241,Imran Iyer,Delhi,Delhi,Headphones,Electronics,1,2499,15,2124.15,Net Banking,Returned
+1731,2026-07-11,CUST0231,Arun Raj,Bengaluru,Karnataka,Keyboard,Electronics,5,1200,0,6000.0,UPI,Delivered
+1732,2026-05-28,CUST0069,Anitha Nair,Pune,Maharashtra,Water Bottle,Home,2,399,15,678.3,UPI,Shipped
+1733,2026-11-06,CUST0088,Meena Iyer,Kochi,Kerala,Water Bottle,Home,1,399,5,379.05,COD,Delivered
+1734,2026-06-25,CUST0212,Imran Khan,Delhi,Delhi,Keyboard,Electronics,4,1200,10,4320.0,Credit Card,Delivered
+1735,2026-10-13,CUST0191,Arun Kumar,Mumbai,Maharashtra,Pen Set,Stationery,5,150,5,712.5,UPI,Shipped
+1736,2026-02-20,CUST0228,Sneha Kumar,Kochi,Kerala,Water Bottle,Home,2,399,0,798.0,UPI,Delivered
+1737,2026-05-23,CUST0162,Karthik Sharma,Hyderabad,Telangana,Running Shoes,Footwear,2,2999,15,5098.3,Credit Card,Delivered
+1738,2026-08-31,CUST0164,Sneha Iyer,Delhi,Delhi,Wireless Mouse,Electronics,3,540,0,1620.0,COD,Delivered
+1739,2026-07-14,CUST0009,Anitha Khan,Madurai,Tamil Nadu,Keyboard,Electronics,2,1200,5,2280.0,Net Banking,Shipped
+1740,2026-09-28,CUST0128,Rahul Iyer,Chennai,Tamil Nadu,Wireless Mouse,Electronics,2,540,15,918.0,COD,Delivered
+1741,2026-08-15,CUST0124,Imran Kumar,Chennai,Tamil Nadu,Running Shoes,Footwear,5,2999,0,14995.0,Debit Card,Delivered
+1742,2026-06-02,CUST0064,Divya Raj,Hyderabad,Telangana,Keyboard,Electronics,5,1200,10,5400.0,Net Banking,Shipped
+1743,2026-09-24,CUST0153,Vijay Kumar,Chennai,Tamil Nadu,Running Shoes,Footwear,1,2999,0,2999.0,COD,Delivered
+1744,2026-06-28,CUST0245,Lakshmi Nair,Mumbai,Maharashtra,Water Bottle,Home,5,399,0,1995.0,COD,Delivered
+1745,2026-02-04,CUST0031,Divya Kumar,Kochi,Kerala,Notebook,Stationery,5,60,5,285.0,Credit Card,Delivered
+1746,2026-05-23,CUST0121,Meena Sharma,Mumbai,Maharashtra,Running Shoes,Footwear,5,2999,0,14995.0,Debit Card,Delivered
+1747,2026-04-30,CUST0178,Rahul Nair,Coimbatore,Tamil Nadu,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Shipped
+1748,2026-10-24,CUST0045,Sneha Iyer,Mumbai,Maharashtra,Keyboard,Electronics,1,1200,10,1080.0,COD,Delivered
+1749,2026-06-30,CUST0003,Karthik Reddy,Coimbatore,Tamil Nadu,Water Bottle,Home,4,399,15,1356.6,Debit Card,Delivered
+1750,2026-11-04,CUST0113,Arun Raj,Bengaluru,Karnataka,Backpack,Accessories,5,1350,0,6750.0,Credit Card,Delivered
+1751,2026-10-12,CUST0009,Anitha Khan,Hyderabad,Telangana,T-Shirt,Clothing,1,499,0,499.0,Credit Card,Delivered
+1752,2026-07-24,CUST0035,Divya Sharma,Hyderabad,Telangana,Pen Set,Stationery,2,150,0,300.0,Credit Card,Shipped
+1753,2026-05-05,CUST0118,Sneha Iyer,Kochi,Kerala,Notebook,Stationery,2,60,5,114.0,Net Banking,Delivered
+1754,2026-11-14,CUST0095,Anitha Nair,Chennai,Tamil Nadu,Desk Lamp,Home,3,899,0,2697.0,COD,Returned
+1755,2026-04-12,CUST0196,Suresh Khan,Delhi,Delhi,Running Shoes,Footwear,4,2999,0,11996.0,COD,Delivered
+1756,2026-04-26,CUST0095,Anitha Nair,Madurai,Tamil Nadu,Pen Set,Stationery,2,150,0,300.0,Net Banking,Shipped
+1757,2026-07-11,CUST0138,Rahul Iyer,Bengaluru,Karnataka,Pen Set,Stationery,3,150,0,450.0,COD,Delivered
+1758,2026-05-08,CUST0108,Arun Raj,Kochi,Kerala,Desk Lamp,Home,4,899,0,3596.0,Net Banking,Delivered
+1759,2026-06-23,CUST0232,Priya Reddy,Hyderabad,Telangana,T-Shirt,Clothing,5,499,0,2495.0,UPI,Delivered
+1760,2026-06-04,CUST0203,Lakshmi Kumar,Mumbai,Maharashtra,T-Shirt,Clothing,2,499,0,998.0,Net Banking,Delivered
+1761,2026-02-15,CUST0018,Karthik Iyer,Kochi,Kerala,Headphones,Electronics,3,2499,0,7497.0,Debit Card,Delivered
+1762,2026-04-16,CUST0014,Karthik Iyer,Delhi,Delhi,Keyboard,Electronics,1,1200,0,1200.0,Debit Card,Cancelled
+1763,2026-09-24,CUST0076,Vijay Iyer,Kochi,Kerala,Headphones,Electronics,5,2499,0,12495.0,Credit Card,Cancelled
+1764,2026-01-22,CUST0198,Meena Iyer,Mumbai,Maharashtra,Pen Set,Stationery,4,150,0,600.0,COD,Delivered
+1765,2026-06-30,CUST0069,Anitha Nair,Chennai,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,UPI,Cancelled
+1766,2026-04-07,CUST0165,Meena Das,Delhi,Delhi,Running Shoes,Footwear,1,2999,0,2999.0,UPI,Cancelled
+1767,2026-04-25,CUST0104,Vijay Reddy,Hyderabad,Telangana,Keyboard,Electronics,2,1200,0,2400.0,Credit Card,Delivered
+1768,2026-10-16,CUST0236,Suresh Iyer,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,4,540,15,1836.0,Debit Card,Delivered
+1769,2026-03-04,CUST0153,Vijay Kumar,Mumbai,Maharashtra,Running Shoes,Footwear,1,2999,15,2549.15,UPI,Returned
+1770,2026-01-08,CUST0195,Anitha Nair,Kochi,Kerala,Wireless Mouse,Electronics,2,540,10,972.0,Credit Card,Shipped
+1771,2026-03-25,CUST0035,Divya Sharma,Coimbatore,Tamil Nadu,T-Shirt,Clothing,1,499,5,474.05,Debit Card,Delivered
+1772,2026-05-06,CUST0108,Arun Raj,Bengaluru,Karnataka,Headphones,Electronics,2,2499,0,4998.0,COD,Delivered
+1773,2026-05-12,CUST0013,Anitha Nair,Pune,Maharashtra,Backpack,Accessories,5,1350,0,6750.0,UPI,Delivered
+1774,2026-01-19,CUST0095,Anitha Nair,Hyderabad,Telangana,Notebook,Stationery,5,60,0,300.0,Credit Card,Cancelled
+1775,2026-11-06,CUST0235,Priya Iyer,Pune,Maharashtra,Water Bottle,Home,4,399,15,1356.6,Credit Card,Delivered
+1776,2026-05-02,CUST0043,Lakshmi Khan,Bengaluru,Karnataka,Desk Lamp,Home,1,899,15,764.15,Credit Card,Delivered
+1777,2026-03-28,CUST0225,Sneha Nair,Kochi,Kerala,T-Shirt,Clothing,3,499,5,1422.15,UPI,Delivered
+1778,2026-05-18,CUST0217,Arun Sharma,Coimbatore,Tamil Nadu,Pen Set,Stationery,4,150,0,600.0,Credit Card,Delivered
+1779,2026-02-23,CUST0199,Anitha Raj,Coimbatore,Tamil Nadu,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Delivered
+1780,2026-10-29,CUST0137,Imran Kumar,Chennai,Tamil Nadu,Running Shoes,Footwear,5,2999,10,13495.5,Debit Card,Cancelled
+1781,2026-03-04,CUST0101,Meena Reddy,Hyderabad,Telangana,Notebook,Stationery,5,60,0,300.0,COD,Delivered
+1782,2026-10-09,CUST0117,Lakshmi Nair,Hyderabad,Telangana,Pen Set,Stationery,3,150,0,450.0,Credit Card,Delivered
+1783,2026-02-11,CUST0031,Divya Kumar,Madurai,Tamil Nadu,Pen Set,Stationery,3,150,0,450.0,Credit Card,Delivered
+1784,2026-08-02,CUST0101,Meena Reddy,Chennai,Tamil Nadu,Desk Lamp,Home,5,899,10,4045.5,COD,Delivered
+1785,2026-03-24,CUST0076,Vijay Iyer,Delhi,Delhi,Desk Lamp,Home,1,899,0,899.0,Net Banking,Delivered
+1786,2026-09-11,CUST0166,Priya Kumar,Delhi,Delhi,Wireless Mouse,Electronics,1,540,15,459.0,Credit Card,Delivered
+1787,2026-09-10,CUST0227,Arun Raj,Mumbai,Maharashtra,Wireless Mouse,Electronics,3,540,0,1620.0,Credit Card,Delivered
+1788,2026-05-04,CUST0223,Vijay Das,Mumbai,Maharashtra,Desk Lamp,Home,5,899,5,4270.25,UPI,Shipped
+1789,2026-07-06,CUST0215,Priya Reddy,Hyderabad,Telangana,T-Shirt,Clothing,5,499,0,2495.0,Net Banking,Delivered
+1790,2026-08-17,CUST0077,Karthik Das,Mumbai,Maharashtra,Headphones,Electronics,4,2499,0,9996.0,COD,Delivered
+1791,2026-09-02,CUST0086,Rahul Raj,Chennai,Tamil Nadu,Wireless Mouse,Electronics,1,540,0,540.0,Net Banking,Delivered
+1792,2026-03-05,CUST0126,Suresh Kumar,Bengaluru,Karnataka,T-Shirt,Clothing,5,499,0,2495.0,UPI,Shipped
+1793,2026-07-15,CUST0130,Sneha Das,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,Debit Card,Delivered
+1794,2026-08-14,CUST0162,Karthik Sharma,Mumbai,Maharashtra,Running Shoes,Footwear,1,2999,15,2549.15,Debit Card,Shipped
+1795,2026-03-26,CUST0237,Lakshmi Khan,Delhi,Delhi,Headphones,Electronics,2,2499,15,4248.3,Debit Card,Delivered
+1796,2026-02-03,CUST0143,Lakshmi Kumar,Coimbatore,Tamil Nadu,Wireless Mouse,Electronics,1,540,0,540.0,Net Banking,Delivered
+1797,2026-11-04,CUST0088,Meena Iyer,Pune,Maharashtra,Headphones,Electronics,1,2499,15,2124.15,Net Banking,Delivered
+1798,2026-08-09,CUST0092,Rahul Iyer,Hyderabad,Telangana,Headphones,Electronics,5,2499,0,12495.0,Net Banking,Delivered
+1799,2026-11-04,CUST0169,Divya Das,Kochi,Kerala,Headphones,Electronics,5,2499,0,12495.0,COD,Delivered
+1800,2026-01-03,CUST0072,Divya Iyer,Bengaluru,Karnataka,Running Shoes,Footwear,1,2999,0,2999.0,Net Banking,Delivered
+1801,2026-08-05,CUST0105,Lakshmi Khan,Pune,Maharashtra,Pen Set,Stationery,1,150,10,135.0,Credit Card,Shipped
+1802,2026-08-04,CUST0062,Priya Sharma,Hyderabad,Telangana,T-Shirt,Clothing,5,499,5,2370.25,Debit Card,Delivered
+1803,2026-05-24,CUST0027,Vijay Sharma,Pune,Maharashtra,Running Shoes,Footwear,2,2999,0,5998.0,COD,Delivered
+1804,2026-08-25,CUST0163,Lakshmi Raj,Hyderabad,Telangana,Headphones,Electronics,1,2499,15,2124.15,Credit Card,Delivered
+1805,2026-09-27,CUST0102,Priya Raj,Chennai,Tamil Nadu,Pen Set,Stationery,1,150,5,142.5,Net Banking,Delivered
+1806,2026-09-21,CUST0082,Rahul Iyer,Coimbatore,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,Debit Card,Delivered
+1807,2026-04-28,CUST0017,Divya Iyer,Madurai,Tamil Nadu,T-Shirt,Clothing,1,499,15,424.15,Net Banking,Delivered
+1808,2026-01-31,CUST0102,Priya Raj,Coimbatore,Tamil Nadu,Desk Lamp,Home,1,899,0,899.0,COD,Delivered
+1809,2026-11-23,CUST0006,Anitha Reddy,Madurai,Tamil Nadu,Pen Set,Stationery,3,150,15,382.5,COD,Delivered
+1810,2026-01-25,CUST0220,Priya Reddy,Bengaluru,Karnataka,Wireless Mouse,Electronics,3,540,0,1620.0,Debit Card,Delivered
+1811,2026-05-20,CUST0148,Karthik Iyer,Chennai,Tamil Nadu,Backpack,Accessories,2,1350,10,2430.0,UPI,Delivered
+1812,2026-01-18,CUST0028,Anitha Iyer,Chennai,Tamil Nadu,Pen Set,Stationery,5,150,0,750.0,UPI,Delivered
+1813,2026-02-14,CUST0051,Vijay Khan,Madurai,Tamil Nadu,Desk Lamp,Home,5,899,0,4495.0,Debit Card,Delivered
+1814,2026-09-03,CUST0045,Sneha Iyer,Madurai,Tamil Nadu,Water Bottle,Home,2,399,10,718.2,Debit Card,Cancelled
+1815,2026-01-30,CUST0055,Meena Sharma,Coimbatore,Tamil Nadu,Keyboard,Electronics,4,1200,0,4800.0,COD,Delivered
+1816,2026-05-20,CUST0127,Meena Das,Bengaluru,Karnataka,Desk Lamp,Home,2,899,0,1798.0,Debit Card,Delivered
+1817,2026-10-05,CUST0216,Anitha Das,Kochi,Kerala,Backpack,Accessories,4,1350,0,5400.0,Debit Card,Delivered
+1818,2026-09-05,CUST0223,Vijay Das,Delhi,Delhi,Pen Set,Stationery,3,150,0,450.0,Debit Card,Delivered
+1819,2026-07-07,CUST0023,Lakshmi Raj,Bengaluru,Karnataka,Backpack,Accessories,2,1350,0,2700.0,Debit Card,Delivered
+1820,2026-05-21,CUST0063,Sneha Raj,Mumbai,Maharashtra,Pen Set,Stationery,2,150,0,300.0,Debit Card,Delivered
+1821,2026-07-03,CUST0144,Meena Raj,Bengaluru,Karnataka,Keyboard,Electronics,5,1200,0,6000.0,Debit Card,Delivered
+1822,2026-08-15,CUST0028,Anitha Iyer,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,10,2427.3,UPI,Delivered
+1823,2026-04-16,CUST0130,Sneha Das,Mumbai,Maharashtra,Pen Set,Stationery,3,150,15,382.5,UPI,Delivered
+1824,2026-07-18,CUST0247,Priya Reddy,Hyderabad,Telangana,Notebook,Stationery,4,60,0,240.0,COD,Cancelled
+1825,2026-01-16,CUST0237,Lakshmi Khan,Kochi,Kerala,Headphones,Electronics,2,2499,0,4998.0,Debit Card,Delivered
+1826,2026-04-28,CUST0224,Lakshmi Nair,Madurai,Tamil Nadu,Keyboard,Electronics,1,1200,0,1200.0,Net Banking,Delivered
+1827,2026-08-12,CUST0220,Priya Reddy,Coimbatore,Tamil Nadu,Keyboard,Electronics,5,1200,0,6000.0,Net Banking,Delivered
+1828,2026-07-31,CUST0192,Suresh Raj,Coimbatore,Tamil Nadu,Water Bottle,Home,4,399,0,1596.0,UPI,Delivered
+1829,2026-01-03,CUST0086,Rahul Raj,Mumbai,Maharashtra,Water Bottle,Home,1,399,5,379.05,Net Banking,Delivered
+1830,2026-09-11,CUST0037,Vijay Nair,Pune,Maharashtra,Backpack,Accessories,4,1350,0,5400.0,UPI,Delivered
+1831,2026-11-16,CUST0096,Divya Nair,Kochi,Kerala,Notebook,Stationery,5,60,10,270.0,Debit Card,Cancelled
+1832,2026-08-08,CUST0144,Meena Raj,Kochi,Kerala,Pen Set,Stationery,3,150,0,450.0,COD,Delivered
+1833,2026-04-06,CUST0083,Arun Khan,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,0,1996.0,UPI,Delivered
+1834,2026-06-10,CUST0116,Imran Iyer,Hyderabad,Telangana,Water Bottle,Home,1,399,15,339.15,Credit Card,Shipped
+1835,2026-06-30,CUST0124,Imran Kumar,Chennai,Tamil Nadu,Backpack,Accessories,1,1350,5,1282.5,Net Banking,Delivered
+1836,2026-05-16,CUST0176,Arun Das,Coimbatore,Tamil Nadu,Backpack,Accessories,2,1350,10,2430.0,COD,Shipped
+1837,2026-06-02,CUST0200,Divya Reddy,Kochi,Kerala,Wireless Mouse,Electronics,2,540,0,1080.0,UPI,Delivered
+1838,2026-10-14,CUST0061,Lakshmi Khan,Delhi,Delhi,Backpack,Accessories,3,1350,0,4050.0,Net Banking,Delivered
+1839,2026-04-04,CUST0165,Meena Das,Mumbai,Maharashtra,Desk Lamp,Home,3,899,0,2697.0,Credit Card,Delivered
+1840,2026-04-11,CUST0096,Divya Nair,Chennai,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,Debit Card,Delivered
+1841,2026-10-28,CUST0173,Imran Nair,Delhi,Delhi,Desk Lamp,Home,3,899,0,2697.0,Net Banking,Delivered
+1842,2026-01-21,CUST0077,Karthik Das,Hyderabad,Telangana,Notebook,Stationery,4,60,0,240.0,COD,Delivered
+1843,2026-01-10,CUST0004,Anitha Das,Delhi,Delhi,Backpack,Accessories,1,1350,0,1350.0,Credit Card,Delivered
+1844,2026-08-08,CUST0137,Imran Kumar,Delhi,Delhi,Desk Lamp,Home,3,899,15,2292.45,Net Banking,Cancelled
+1845,2026-03-09,CUST0091,Karthik Nair,Madurai,Tamil Nadu,Headphones,Electronics,1,2499,5,2374.05,COD,Shipped
+1846,2026-09-19,CUST0010,Divya Reddy,Hyderabad,Telangana,T-Shirt,Clothing,4,499,10,1796.4,COD,Delivered
+1847,2026-08-05,CUST0001,Anitha Raj,Mumbai,Maharashtra,Pen Set,Stationery,1,150,0,150.0,Debit Card,Delivered
+1848,2026-06-13,CUST0202,Imran Reddy,Hyderabad,Telangana,Backpack,Accessories,1,1350,10,1215.0,Credit Card,Delivered
+1849,2026-03-07,CUST0060,Vijay Nair,Hyderabad,Telangana,Pen Set,Stationery,5,150,0,750.0,Credit Card,Delivered
+1850,2026-07-06,CUST0100,Vijay Raj,Hyderabad,Telangana,Notebook,Stationery,4,60,15,204.0,Credit Card,Delivered
+1851,2026-09-26,CUST0229,Karthik Iyer,Madurai,Tamil Nadu,Running Shoes,Footwear,1,2999,0,2999.0,UPI,Delivered
+1852,2026-10-29,CUST0082,Rahul Iyer,Pune,Maharashtra,Water Bottle,Home,4,399,5,1516.2,UPI,Returned
+1853,2026-03-18,CUST0166,Priya Kumar,Chennai,Tamil Nadu,T-Shirt,Clothing,4,499,5,1896.2,Debit Card,Shipped
+1854,2026-09-06,CUST0149,Meena Reddy,Chennai,Tamil Nadu,Pen Set,Stationery,5,150,10,675.0,COD,Cancelled
+1855,2026-07-25,CUST0080,Divya Reddy,Pune,Maharashtra,Desk Lamp,Home,5,899,0,4495.0,Net Banking,Delivered
+1856,2026-09-08,CUST0199,Anitha Raj,Delhi,Delhi,Notebook,Stationery,5,60,0,300.0,COD,Shipped
+1857,2026-09-30,CUST0196,Suresh Khan,Hyderabad,Telangana,Desk Lamp,Home,4,899,15,3056.6,COD,Delivered
+1858,2026-03-30,CUST0058,Anitha Das,Madurai,Tamil Nadu,T-Shirt,Clothing,2,499,5,948.1,Credit Card,Delivered
+1859,2026-10-17,CUST0022,Karthik Khan,Pune,Maharashtra,Keyboard,Electronics,5,1200,15,5100.0,Net Banking,Shipped
+1860,2026-09-20,CUST0140,Vijay Reddy,Coimbatore,Tamil Nadu,Notebook,Stationery,3,60,5,171.0,UPI,Delivered
+1861,2026-10-16,CUST0057,Sneha Khan,Pune,Maharashtra,Water Bottle,Home,4,399,5,1516.2,Credit Card,Delivered
+1862,2026-07-11,CUST0243,Lakshmi Kumar,Kochi,Kerala,Headphones,Electronics,3,2499,5,7122.15,Debit Card,Delivered
+1863,2026-03-25,CUST0167,Vijay Raj,Kochi,Kerala,Headphones,Electronics,1,2499,5,2374.05,Net Banking,Delivered
+1864,2026-11-23,CUST0176,Arun Das,Delhi,Delhi,Notebook,Stationery,4,60,10,216.0,UPI,Shipped
+1865,2026-08-07,CUST0224,Lakshmi Nair,Hyderabad,Telangana,Notebook,Stationery,3,60,0,180.0,UPI,Delivered
+1866,2026-01-31,CUST0208,Arun Kumar,Coimbatore,Tamil Nadu,Water Bottle,Home,2,399,0,798.0,UPI,Cancelled
+1867,2026-11-26,CUST0114,Karthik Sharma,Bengaluru,Karnataka,Pen Set,Stationery,5,150,0,750.0,Net Banking,Delivered
+1868,2026-11-04,CUST0233,Suresh Reddy,Kochi,Kerala,Notebook,Stationery,4,60,0,240.0,Credit Card,Delivered
+1869,2026-04-23,CUST0078,Meena Iyer,Kochi,Kerala,Pen Set,Stationery,2,150,0,300.0,Debit Card,Cancelled
+1870,2026-06-25,CUST0083,Arun Khan,Delhi,Delhi,Backpack,Accessories,1,1350,15,1147.5,Net Banking,Delivered
+1871,2026-11-21,CUST0041,Lakshmi Kumar,Kochi,Kerala,Desk Lamp,Home,2,899,0,1798.0,Debit Card,Delivered
+1872,2026-09-17,CUST0080,Divya Reddy,Bengaluru,Karnataka,Running Shoes,Footwear,1,2999,0,2999.0,UPI,Delivered
+1873,2026-01-26,CUST0187,Imran Iyer,Coimbatore,Tamil Nadu,T-Shirt,Clothing,4,499,10,1796.4,Debit Card,Delivered
+1874,2026-01-27,CUST0138,Rahul Iyer,Pune,Maharashtra,Headphones,Electronics,1,2499,15,2124.15,Debit Card,Delivered
+1875,2026-06-07,CUST0222,Rahul Raj,Delhi,Delhi,Pen Set,Stationery,5,150,0,750.0,UPI,Delivered
+1876,2026-11-28,CUST0052,Vijay Sharma,Coimbatore,Tamil Nadu,Running Shoes,Footwear,1,2999,5,2849.05,Debit Card,Delivered
+1877,2026-08-03,CUST0116,Imran Iyer,Madurai,Tamil Nadu,Keyboard,Electronics,1,1200,5,1140.0,Credit Card,Delivered
+1878,2026-09-08,CUST0095,Anitha Nair,Mumbai,Maharashtra,Keyboard,Electronics,2,1200,0,2400.0,COD,Delivered
+1879,2026-10-09,CUST0026,Lakshmi Khan,Madurai,Tamil Nadu,Desk Lamp,Home,4,899,5,3416.2,COD,Delivered
+1880,2026-10-04,CUST0128,Rahul Iyer,Coimbatore,Tamil Nadu,Desk Lamp,Home,2,899,15,1528.3,COD,Returned
+1881,2026-10-15,CUST0098,Rahul Das,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,0,2697.0,Net Banking,Delivered
+1882,2026-04-01,CUST0132,Vijay Kumar,Coimbatore,Tamil Nadu,Backpack,Accessories,3,1350,5,3847.5,Net Banking,Delivered
+1883,2026-06-18,CUST0208,Arun Kumar,Chennai,Tamil Nadu,Notebook,Stationery,4,60,5,228.0,UPI,Delivered
+1884,2026-07-08,CUST0144,Meena Raj,Bengaluru,Karnataka,Desk Lamp,Home,2,899,0,1798.0,Net Banking,Returned
+1885,2026-04-04,CUST0097,Suresh Sharma,Madurai,Tamil Nadu,Water Bottle,Home,3,399,0,1197.0,Net Banking,Returned
+1886,2026-08-05,CUST0031,Divya Kumar,Hyderabad,Telangana,Headphones,Electronics,2,2499,5,4748.1,Debit Card,Delivered
+1887,2026-08-22,CUST0155,Anitha Iyer,Kochi,Kerala,Running Shoes,Footwear,1,2999,15,2549.15,UPI,Delivered
+1888,2026-09-25,CUST0209,Arun Nair,Coimbatore,Tamil Nadu,T-Shirt,Clothing,3,499,5,1422.15,COD,Shipped
+1889,2026-11-23,CUST0214,Vijay Sharma,Chennai,Tamil Nadu,T-Shirt,Clothing,3,499,15,1272.45,Net Banking,Cancelled
+1890,2026-08-17,CUST0111,Rahul Das,Mumbai,Maharashtra,Running Shoes,Footwear,1,2999,0,2999.0,Credit Card,Shipped
+1891,2026-01-14,CUST0069,Anitha Nair,Chennai,Tamil Nadu,Pen Set,Stationery,3,150,0,450.0,UPI,Delivered
+1892,2026-01-09,CUST0196,Suresh Khan,Madurai,Tamil Nadu,Backpack,Accessories,5,1350,15,5737.5,Credit Card,Delivered
+1893,2026-11-08,CUST0222,Rahul Raj,Kochi,Kerala,Water Bottle,Home,3,399,5,1137.15,UPI,Delivered
+1894,2026-05-31,CUST0032,Anitha Sharma,Hyderabad,Telangana,Running Shoes,Footwear,4,2999,0,11996.0,Credit Card,Shipped
+1895,2026-07-31,CUST0178,Rahul Nair,Mumbai,Maharashtra,Water Bottle,Home,4,399,5,1516.2,Debit Card,Delivered
+1896,2026-04-26,CUST0178,Rahul Nair,Madurai,Tamil Nadu,Water Bottle,Home,1,399,5,379.05,Credit Card,Delivered
+1897,2026-11-22,CUST0180,Lakshmi Raj,Hyderabad,Telangana,Desk Lamp,Home,1,899,0,899.0,Debit Card,Delivered
+1898,2026-06-22,CUST0217,Arun Sharma,Madurai,Tamil Nadu,Desk Lamp,Home,2,899,5,1708.1,Debit Card,Delivered
+1899,2026-11-24,CUST0041,Lakshmi Kumar,Pune,Maharashtra,Headphones,Electronics,2,2499,10,4498.2,Net Banking,Delivered
+1900,2026-02-17,CUST0141,Karthik Nair,Delhi,Delhi,T-Shirt,Clothing,2,499,15,848.3,UPI,Delivered
+1901,2026-03-15,CUST0182,Vijay Nair,Chennai,Tamil Nadu,T-Shirt,Clothing,3,499,15,1272.45,Net Banking,Delivered
+1902,2026-05-08,CUST0246,Vijay Khan,Mumbai,Maharashtra,Pen Set,Stationery,2,150,0,300.0,COD,Delivered
+1903,2026-05-27,CUST0032,Anitha Sharma,Hyderabad,Telangana,Wireless Mouse,Electronics,4,540,15,1836.0,Net Banking,Shipped
+1904,2026-08-14,CUST0173,Imran Nair,Hyderabad,Telangana,Pen Set,Stationery,1,150,0,150.0,Debit Card,Shipped
+1905,2026-10-13,CUST0117,Lakshmi Nair,Pune,Maharashtra,Backpack,Accessories,5,1350,0,6750.0,COD,Delivered
+1906,2026-11-30,CUST0225,Sneha Nair,Hyderabad,Telangana,Desk Lamp,Home,2,899,0,1798.0,UPI,Delivered
+1907,2026-11-15,CUST0237,Lakshmi Khan,Kochi,Kerala,Keyboard,Electronics,3,1200,0,3600.0,UPI,Returned
+1908,2026-09-27,CUST0248,Anitha Kumar,Bengaluru,Karnataka,Desk Lamp,Home,5,899,15,3820.75,Net Banking,Shipped
+1909,2026-01-28,CUST0144,Meena Raj,Chennai,Tamil Nadu,Running Shoes,Footwear,5,2999,0,14995.0,UPI,Delivered
+1910,2026-05-01,CUST0165,Meena Das,Chennai,Tamil Nadu,Notebook,Stationery,5,60,0,300.0,Credit Card,Delivered
+1911,2026-03-22,CUST0074,Arun Kumar,Kochi,Kerala,Headphones,Electronics,2,2499,0,4998.0,Debit Card,Shipped
+1912,2026-04-03,CUST0072,Divya Iyer,Pune,Maharashtra,Notebook,Stationery,4,60,0,240.0,Net Banking,Delivered
+1913,2026-09-03,CUST0098,Rahul Das,Delhi,Delhi,Pen Set,Stationery,3,150,0,450.0,COD,Delivered
+1914,2026-11-22,CUST0156,Karthik Raj,Madurai,Tamil Nadu,Notebook,Stationery,2,60,0,120.0,Net Banking,Delivered
+1915,2026-04-20,CUST0232,Priya Reddy,Hyderabad,Telangana,Running Shoes,Footwear,4,2999,0,11996.0,Debit Card,Delivered
+1916,2026-02-09,CUST0216,Anitha Das,Coimbatore,Tamil Nadu,T-Shirt,Clothing,3,499,10,1347.3,Credit Card,Shipped
+1917,2026-08-19,CUST0044,Meena Sharma,Mumbai,Maharashtra,Headphones,Electronics,2,2499,0,4998.0,Net Banking,Shipped
+1918,2026-06-05,CUST0155,Anitha Iyer,Bengaluru,Karnataka,Desk Lamp,Home,3,899,0,2697.0,Net Banking,Delivered
+1919,2026-06-18,CUST0062,Priya Sharma,Chennai,Tamil Nadu,Keyboard,Electronics,2,1200,5,2280.0,UPI,Delivered
+1920,2026-10-19,CUST0237,Lakshmi Khan,Madurai,Tamil Nadu,Water Bottle,Home,5,399,5,1895.25,UPI,Delivered
+1921,2026-03-02,CUST0034,Vijay Das,Kochi,Kerala,Desk Lamp,Home,1,899,0,899.0,Net Banking,Delivered
+1922,2026-02-20,CUST0190,Vijay Raj,Mumbai,Maharashtra,Notebook,Stationery,3,60,0,180.0,Net Banking,Shipped
+1923,2026-09-07,CUST0177,Imran Sharma,Coimbatore,Tamil Nadu,Backpack,Accessories,2,1350,15,2295.0,Net Banking,Shipped
+1924,2026-01-28,CUST0064,Divya Raj,Coimbatore,Tamil Nadu,Desk Lamp,Home,3,899,15,2292.45,COD,Shipped
+1925,2026-10-20,CUST0169,Divya Das,Pune,Maharashtra,Notebook,Stationery,4,60,0,240.0,Credit Card,Cancelled
+1926,2026-08-04,CUST0155,Anitha Iyer,Bengaluru,Karnataka,Notebook,Stationery,1,60,0,60.0,COD,Delivered
+1927,2026-03-26,CUST0117,Lakshmi Nair,Madurai,Tamil Nadu,Running Shoes,Footwear,4,2999,0,11996.0,Credit Card,Delivered
+1928,2026-07-29,CUST0158,Anitha Raj,Chennai,Tamil Nadu,Backpack,Accessories,3,1350,0,4050.0,Debit Card,Delivered
+1929,2026-08-09,CUST0141,Karthik Nair,Chennai,Tamil Nadu,Pen Set,Stationery,4,150,0,600.0,Debit Card,Returned
+1930,2026-05-01,CUST0094,Priya Nair,Kochi,Kerala,Desk Lamp,Home,4,899,0,3596.0,UPI,Delivered
+1931,2026-07-13,CUST0128,Rahul Iyer,Mumbai,Maharashtra,Wireless Mouse,Electronics,4,540,0,2160.0,Credit Card,Delivered
+1932,2026-06-01,CUST0139,Imran Nair,Kochi,Kerala,Running Shoes,Footwear,4,2999,5,11396.2,Debit Card,Delivered
+1933,2026-06-22,CUST0154,Sneha Iyer,Kochi,Kerala,Notebook,Stationery,2,60,10,108.0,Net Banking,Delivered
+1934,2026-11-16,CUST0156,Karthik Raj,Mumbai,Maharashtra,Keyboard,Electronics,1,1200,5,1140.0,COD,Delivered
+1935,2026-06-07,CUST0008,Vijay Kumar,Chennai,Tamil Nadu,Water Bottle,Home,2,399,15,678.3,Net Banking,Delivered
+1936,2026-05-14,CUST0200,Divya Reddy,Bengaluru,Karnataka,Wireless Mouse,Electronics,1,540,0,540.0,UPI,Delivered
+1937,2026-08-10,CUST0231,Arun Raj,Madurai,Tamil Nadu,Running Shoes,Footwear,4,2999,15,10196.6,Credit Card,Delivered
+1938,2026-09-26,CUST0130,Sneha Das,Pune,Maharashtra,Running Shoes,Footwear,5,2999,5,14245.25,Net Banking,Delivered
+1939,2026-10-05,CUST0170,Anitha Reddy,Kochi,Kerala,T-Shirt,Clothing,3,499,5,1422.15,Debit Card,Delivered
+1940,2026-03-23,CUST0111,Rahul Das,Madurai,Tamil Nadu,Pen Set,Stationery,5,150,0,750.0,Net Banking,Delivered
+1941,2026-11-01,CUST0124,Imran Kumar,Kochi,Kerala,Headphones,Electronics,4,2499,10,8996.4,Credit Card,Shipped
+1942,2026-11-06,CUST0234,Imran Raj,Madurai,Tamil Nadu,Wireless Mouse,Electronics,4,540,0,2160.0,COD,Shipped
+1943,2026-01-15,CUST0215,Priya Reddy,Mumbai,Maharashtra,Pen Set,Stationery,5,150,0,750.0,Debit Card,Delivered
+1944,2026-10-27,CUST0167,Vijay Raj,Madurai,Tamil Nadu,Desk Lamp,Home,3,899,0,2697.0,Net Banking,Delivered
+1945,2026-03-15,CUST0065,Anitha Raj,Madurai,Tamil Nadu,Notebook,Stationery,2,60,10,108.0,Net Banking,Delivered
+1946,2026-02-10,CUST0052,Vijay Sharma,Madurai,Tamil Nadu,Running Shoes,Footwear,1,2999,10,2699.1,Debit Card,Delivered
+1947,2026-03-26,CUST0131,Lakshmi Das,Pune,Maharashtra,Pen Set,Stationery,4,150,10,540.0,Debit Card,Delivered
+1948,2026-02-25,CUST0075,Imran Kumar,Delhi,Delhi,Running Shoes,Footwear,2,2999,0,5998.0,UPI,Delivered
+1949,2026-01-02,CUST0105,Lakshmi Khan,Chennai,Tamil Nadu,Desk Lamp,Home,1,899,0,899.0,Credit Card,Delivered
+1950,2026-07-07,CUST0122,Vijay Iyer,Pune,Maharashtra,Headphones,Electronics,5,2499,15,10620.75,Credit Card,Returned
+1951,2026-04-01,CUST0020,Lakshmi Khan,Chennai,Tamil Nadu,Backpack,Accessories,3,1350,5,3847.5,COD,Returned
+1952,2026-09-25,CUST0102,Priya Raj,Mumbai,Maharashtra,Running Shoes,Footwear,4,2999,0,11996.0,COD,Shipped
+1953,2026-04-06,CUST0025,Rahul Nair,Chennai,Tamil Nadu,Pen Set,Stationery,4,150,5,570.0,Credit Card,Delivered
+1954,2026-06-29,CUST0148,Karthik Iyer,Chennai,Tamil Nadu,Running Shoes,Footwear,5,2999,5,14245.25,Net Banking,Delivered
+1955,2026-01-20,CUST0212,Imran Khan,Bengaluru,Karnataka,Running Shoes,Footwear,2,2999,0,5998.0,COD,Cancelled
+1956,2026-03-06,CUST0144,Meena Raj,Pune,Maharashtra,Keyboard,Electronics,4,1200,5,4560.0,Net Banking,Delivered
+1957,2026-09-14,CUST0185,Anitha Das,Madurai,Tamil Nadu,T-Shirt,Clothing,1,499,0,499.0,Debit Card,Delivered
+1958,2026-07-24,CUST0032,Anitha Sharma,Bengaluru,Karnataka,Pen Set,Stationery,1,150,10,135.0,Net Banking,Shipped
+1959,2026-03-02,CUST0152,Meena Das,Madurai,Tamil Nadu,Wireless Mouse,Electronics,5,540,0,2700.0,COD,Delivered
+1960,2026-06-14,CUST0193,Arun Kumar,Pune,Maharashtra,T-Shirt,Clothing,2,499,5,948.1,Credit Card,Delivered
+1961,2026-10-02,CUST0135,Imran Raj,Madurai,Tamil Nadu,Wireless Mouse,Electronics,4,540,0,2160.0,Net Banking,Delivered
+1962,2026-01-04,CUST0118,Sneha Iyer,Mumbai,Maharashtra,Pen Set,Stationery,3,150,15,382.5,UPI,Delivered
+1963,2026-01-30,CUST0031,Divya Kumar,Coimbatore,Tamil Nadu,Water Bottle,Home,3,399,0,1197.0,COD,Delivered
+1964,2026-01-07,CUST0248,Anitha Kumar,Delhi,Delhi,Notebook,Stationery,5,60,0,300.0,Debit Card,Delivered
+1965,2026-09-21,CUST0067,Lakshmi Kumar,Hyderabad,Telangana,Headphones,Electronics,4,2499,15,8496.6,UPI,Delivered
+1966,2026-06-15,CUST0005,Arun Raj,Madurai,Tamil Nadu,Notebook,Stationery,1,60,0,60.0,Credit Card,Shipped
+1967,2026-07-22,CUST0068,Divya Das,Delhi,Delhi,Desk Lamp,Home,1,899,0,899.0,COD,Delivered
+1968,2026-09-20,CUST0195,Anitha Nair,Kochi,Kerala,Headphones,Electronics,3,2499,0,7497.0,COD,Delivered
+1969,2026-06-16,CUST0212,Imran Khan,Pune,Maharashtra,Desk Lamp,Home,4,899,0,3596.0,Credit Card,Delivered
+1970,2026-05-10,CUST0033,Imran Das,Delhi,Delhi,Notebook,Stationery,4,60,10,216.0,Credit Card,Delivered
+1971,2026-09-05,CUST0209,Arun Nair,Pune,Maharashtra,Desk Lamp,Home,5,899,0,4495.0,Net Banking,Shipped
+1972,2026-07-11,CUST0072,Divya Iyer,Mumbai,Maharashtra,Desk Lamp,Home,1,899,5,854.05,Net Banking,Cancelled
+1973,2026-06-24,CUST0072,Divya Iyer,Bengaluru,Karnataka,Keyboard,Electronics,2,1200,0,2400.0,UPI,Delivered
+1974,2026-05-26,CUST0165,Meena Das,Mumbai,Maharashtra,Running Shoes,Footwear,5,2999,15,12745.75,Credit Card,Delivered
+1975,2026-05-23,CUST0200,Divya Reddy,Madurai,Tamil Nadu,Keyboard,Electronics,4,1200,5,4560.0,Credit Card,Cancelled
+1976,2026-10-02,CUST0247,Priya Reddy,Madurai,Tamil Nadu,T-Shirt,Clothing,4,499,15,1696.6,Net Banking,Delivered
+1977,2026-04-29,CUST0165,Meena Das,Coimbatore,Tamil Nadu,Desk Lamp,Home,1,899,0,899.0,Credit Card,Delivered
+1978,2026-05-26,CUST0052,Vijay Sharma,Hyderabad,Telangana,T-Shirt,Clothing,1,499,0,499.0,Net Banking,Delivered
+1979,2026-08-22,CUST0213,Rahul Sharma,Delhi,Delhi,T-Shirt,Clothing,4,499,0,1996.0,Credit Card,Delivered
+1980,2026-06-15,CUST0125,Imran Iyer,Kochi,Kerala,Headphones,Electronics,5,2499,0,12495.0,Net Banking,Cancelled
+1981,2026-01-09,CUST0099,Sneha Nair,Delhi,Delhi,Running Shoes,Footwear,3,2999,0,8997.0,Debit Card,Cancelled
+1982,2026-04-27,CUST0169,Divya Das,Pune,Maharashtra,Water Bottle,Home,2,399,0,798.0,UPI,Delivered
+1983,2026-10-15,CUST0131,Lakshmi Das,Pune,Maharashtra,Water Bottle,Home,3,399,10,1077.3,Debit Card,Delivered
+1984,2026-02-05,CUST0062,Priya Sharma,Bengaluru,Karnataka,Headphones,Electronics,3,2499,0,7497.0,Net Banking,Delivered
+1985,2026-06-28,CUST0122,Vijay Iyer,Madurai,Tamil Nadu,Backpack,Accessories,2,1350,0,2700.0,Net Banking,Delivered
+1986,2026-07-27,CUST0020,Lakshmi Khan,Chennai,Tamil Nadu,Wireless Mouse,Electronics,2,540,0,1080.0,COD,Delivered
+1987,2026-02-17,CUST0054,Suresh Reddy,Chennai,Tamil Nadu,T-Shirt,Clothing,5,499,0,2495.0,UPI,Delivered
+1988,2026-06-25,CUST0154,Sneha Iyer,Bengaluru,Karnataka,Keyboard,Electronics,5,1200,10,5400.0,UPI,Shipped
+1989,2026-03-16,CUST0024,Sneha Sharma,Coimbatore,Tamil Nadu,Desk Lamp,Home,2,899,5,1708.1,Credit Card,Cancelled
+1990,2026-07-15,CUST0144,Meena Raj,Pune,Maharashtra,Wireless Mouse,Electronics,5,540,0,2700.0,Net Banking,Returned
+1991,2026-01-25,CUST0052,Vijay Sharma,Kochi,Kerala,Pen Set,Stationery,1,150,0,150.0,Net Banking,Delivered
+1992,2026-02-12,CUST0186,Sneha Iyer,Delhi,Delhi,T-Shirt,Clothing,1,499,0,499.0,Net Banking,Shipped
+1993,2026-02-07,CUST0006,Anitha Reddy,Pune,Maharashtra,Headphones,Electronics,3,2499,0,7497.0,COD,Delivered
+1994,2026-11-21,CUST0246,Vijay Khan,Delhi,Delhi,Backpack,Accessories,5,1350,5,6412.5,COD,Delivered
+1995,2026-06-02,CUST0171,Karthik Iyer,Bengaluru,Karnataka,Keyboard,Electronics,4,1200,0,4800.0,Credit Card,Returned
+1996,2026-02-27,CUST0001,Anitha Raj,Bengaluru,Karnataka,T-Shirt,Clothing,2,499,15,848.3,COD,Delivered
+1997,2026-01-04,CUST0063,Sneha Raj,Chennai,Tamil Nadu,Backpack,Accessories,1,1350,0,1350.0,Credit Card,Cancelled
+1998,2026-07-22,CUST0054,Suresh Reddy,Mumbai,Maharashtra,Water Bottle,Home,1,399,15,339.15,Credit Card,Delivered
+1999,2026-05-20,CUST0127,Meena Das,Mumbai,Maharashtra,Headphones,Electronics,4,2499,0,9996.0,Net Banking,Delivered
+2000,2026-03-09,CUST0173,Imran Nair,Mumbai,Maharashtra,Keyboard,Electronics,5,1200,15,5100.0,Credit Card,Delivered
